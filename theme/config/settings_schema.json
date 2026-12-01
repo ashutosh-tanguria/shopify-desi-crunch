@@ -1,0 +1,105 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Desi Crunch",
+    "theme_version": "3.0.0",
+    "theme_author": "Desi Crunch portfolio",
+    "theme_documentation_url": "https://shopify.dev/docs/storefronts/themes",
+    "theme_support_url": "https://help.shopify.com/"
+  },
+  {
+    "name": "Brand identity",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logo"
+      },
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon"
+      },
+      {
+        "type": "color",
+        "id": "color_paper",
+        "label": "Page background",
+        "default": "#F1F0EB"
+      },
+      {
+        "type": "color",
+        "id": "color_ink",
+        "label": "Text",
+        "default": "#15120F"
+      },
+      {
+        "type": "checkbox",
+        "id": "use_custom_fonts",
+        "label": "Replace bundled brand fonts",
+        "default": false
+      },
+      {
+        "type": "font_picker",
+        "id": "heading_font",
+        "label": "Heading font (when replacing)",
+        "default": "oswald_n7"
+      },
+      {
+        "type": "font_picker",
+        "id": "body_font",
+        "label": "Body font (when replacing)",
+        "default": "assistant_n4"
+      }
+    ]
+  },
+  {
+    "name": "Motion",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "use_gsap",
+        "label": "Load GSAP and ScrollTrigger",
+        "info": "Only enable after adding gsap.min.js and ScrollTrigger.min.js to assets (npm run vendor:gsap). Without it the built-in motion engine runs.",
+        "default": false
+      }
+    ]
+  },
+  {
+    "name": "Bag and delivery",
+    "settings": [
+      {
+        "type": "number",
+        "id": "shipping_threshold",
+        "label": "Free delivery threshold in INR (0 hides the bar)",
+        "info": "Display only. Configure the real rate in Shopify shipping settings.",
+        "default": 599
+      },
+      {
+        "type": "collection",
+        "id": "upsell_collection",
+        "label": "Bag drawer suggestions"
+      },
+      {
+        "type": "textarea",
+        "id": "serviceability_note",
+        "label": "Pincode checker reply",
+        "default": "Delivery and cash on delivery availability are confirmed at checkout."
+      }
+    ]
+  },
+  {
+    "name": "Support",
+    "settings": [
+      {
+        "type": "text",
+        "id": "support_email",
+        "label": "Support email"
+      },
+      {
+        "type": "text",
+        "id": "whatsapp",
+        "label": "WhatsApp number with country code (digits)"
+      }
+    ]
+  }
+]

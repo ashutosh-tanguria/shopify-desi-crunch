@@ -1,0 +1,9 @@
+{
+  "current": {
+    "color_paper": "#F1F0EB",
+    "color_ink": "#15120F",
+    "use_custom_fonts": false,
+    "use_gsap": false,
+    "shipping_threshold": 599
+  }
+}

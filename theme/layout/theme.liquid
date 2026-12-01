@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="{{ settings.color_ink }}">
+  <title>{{ page_title | escape }}{% if current_tags %} · {{ current_tags | join: ', ' | escape }}{% endif %}{% if current_page != 1 %} · Page {{ current_page }}{% endif %}{% unless page_title contains shop.name %} | {{ shop.name | escape }}{% endunless %}</title>
+  {%- if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+  <link rel="canonical" href="{{ canonical_url }}">
+  <meta property="og:site_name" content="{{ shop.name | escape }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:type" content="{% if request.page_type == 'product' %}product{% else %}website{% endif %}">
+  <meta property="og:description" content="{{ page_description | default: shop.description | escape }}">
+  {%- if page_image %}<meta property="og:image" content="https:{{ page_image | image_url: width: 1200 }}">{% endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{% if settings.favicon != blank %}{{ settings.favicon | image_url: width: 64 }}{% else %}{{ 'favicon.svg' | asset_url }}{% endif %}">
+  <link rel="preload" href="{{ 'dc-display.woff' | asset_url }}" as="font" type="font/woff" crossorigin>
+  <style>
+    @font-face{font-family:'DC Display';src:url('{{ 'dc-display.woff' | asset_url }}') format('woff');font-weight:400 900;font-display:swap}
+    @font-face{font-family:'DC Sans';src:url('{{ 'dc-sans.woff' | asset_url }}') format('woff');font-weight:400 500;font-display:swap}
+    @font-face{font-family:'DC Sans';src:url('{{ 'dc-sans-bold.woff' | asset_url }}') format('woff');font-weight:600 800;font-display:swap}
+    @font-face{font-family:'DC Deva';src:url('{{ 'dc-deva.woff' | asset_url }}') format('woff');font-display:swap}
+    @font-face{font-family:'DC Rupee';src:url('{{ 'dc-deva.woff' | asset_url }}') format('woff');unicode-range:U+20B9;font-display:swap}
+  </style>
+  {{ 'dc.css' | asset_url | stylesheet_tag }}
+  {{ 'theme.css' | asset_url | stylesheet_tag }}
+  <style>
+    :root{--paper:{{ settings.color_paper }};--ink:{{ settings.color_ink }}}
+    {%- if settings.use_custom_fonts %}
+    {{ settings.heading_font | font_face: font_display: 'swap' }}
+    {{ settings.body_font | font_face: font_display: 'swap' }}
+    :root{--display:{{ settings.heading_font.family }},{{ settings.heading_font.fallback_families }};--sans:{{ settings.body_font.family }},'DC Rupee',{{ settings.body_font.fallback_families }}}
+    {%- endif %}
+  </style>
+  {{ content_for_header }}
+  <script>
+    window.DC = {
+      root: {{ routes.root_url | json }},
+      cart: {{ routes.cart_url | json }},
+      add: {{ routes.cart_add_url | json }},
+      change: {{ routes.cart_change_url | json }},
+      update: {{ routes.cart_update_url | json }},
+      search: {{ routes.search_url | json }},
+      predictive: {{ routes.predictive_search_url | json }},
+      allProducts: {{ routes.all_products_collection_url | json }},
+      threshold: {{ settings.shipping_threshold | default: 0 | times: 100 | json }},
+      currency: {{ cart.currency.iso_code | json }},
+      serviceability: {{ settings.serviceability_note | json }}
+    };
+  </script>
+  {%- if settings.use_gsap %}
+  <script src="{{ 'gsap.min.js' | asset_url }}" defer></script>
+  <script src="{{ 'ScrollTrigger.min.js' | asset_url }}" defer></script>
+  {%- endif %}
+  <script src="{{ 'motion.js' | asset_url }}" defer></script>
+  <script src="{{ 'theme.js' | asset_url }}" defer></script>
+</head>
+<body class="{% if request.page_type == 'index' %}has-hero{% endif %}">
+  <a class="skip" href="#main">{{ 'general.accessibility.skip_to_content' | t }}</a>
+  {% sections 'header-group' %}
+  <main id="main" tabindex="-1">{{ content_for_layout }}</main>
+  <div class="dc-footer">{% sections 'footer-group' %}</div>
+  <div id="dc-overlay"></div>
+  <div class="toast" id="dc-toast" role="status" aria-live="polite" hidden></div>
+  <script type="application/json" id="dc-upsell">[{% for p in settings.upsell_collection.products limit: 4 %}{% assign uv = p.selected_or_first_available_variant %}{"id":{{ uv.id }},"handle":{{ p.handle | json }},"title":{{ p.title | json }},"price":{{ uv.price }},"available":{{ uv.available }},"image":{% if p.featured_image %}{{ p.featured_image | image_url: width: 160 | json }}{% else %}null{% endif %}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
+  <template id="dc-assets" data-base="{{ 'logo.svg' | asset_url | split: 'logo.svg' | first }}"></template>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":{{ shop.name | json }},"url":{{ shop.url | json }}}</script>
+</body>
+</html>
