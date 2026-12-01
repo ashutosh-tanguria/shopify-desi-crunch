@@ -1,0 +1,1 @@
+<button class="{{ class | default: 'wish' }}" type="button" data-wish="{{ product.handle }}" data-url="{{ product.url }}" data-title="{{ product.title | escape }}" aria-pressed="false" aria-label="Save {{ product.title | escape }} to wishlist">{% render 'icon', name: 'heart' %}</button>

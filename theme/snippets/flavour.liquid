@@ -1,0 +1,244 @@
+{%- comment -%} Pack colour and index data for the 30 bundled flavours. Metafields in the 'custom' namespace override them. {%- endcomment -%}
+{%- case field -%}
+{%- when 'color' -%}
+{%- if product.metafields.custom.flavour_color != blank -%}{{ product.metafields.custom.flavour_color.value | escape }}{%- else -%}
+{%- case product.handle -%}
+{%- when 'himalayan-salt-makhana' -%}#E9B8A6
+{%- when 'peri-peri-makhana' -%}#B22A17
+{%- when 'creamy-pepper-makhana' -%}#E8DFC6
+{%- when 'mint-masala-makhana' -%}#2C6A47
+{%- when 'tandoori-tadka-makhana' -%}#C34C16
+{%- when 'chana-jor-garam' -%}#E3A21C
+{%- when 'bombay-chivda' -%}#1D5B63
+{%- when 'moong-dal-crunch' -%}#CDB534
+{%- when 'masala-methi-mix' -%}#52611F
+{%- when 'khatta-meetha' -%}#8C2C4A
+{%- when 'jowar-masala-puffs' -%}#E0602A
+{%- when 'ragi-chilli-chips' -%}#6C2032
+{%- when 'bajra-jeera-bites' -%}#7B856D
+{%- when 'millet-chaat-crisps' -%}#57397A
+{%- when 'choco-almond-bar' -%}#3A2219
+{%- when 'peanut-jaggery-bar' -%}#B87419
+{%- when 'coconut-cacao-bar' -%}#DCCFBB
+{%- when 'coffee-cashew-bar' -%}#6A4934
+{%- when 'masala-cashews' -%}#93271A
+{%- when 'nutty-delight-trail-mix' -%}#254A39
+{%- when 'salted-almonds' -%}#3B5A7E
+{%- when 'cranberry-seed-mix' -%}#98193A
+{%- when 'besan-laddoo' -%}#EBA615
+{%- when 'til-gur-bites' -%}#87582A
+{%- when 'coconut-nariyal-bites' -%}#EBE4D5
+{%- when 'cardamom-oat-granola' -%}#6C8D9F
+{%- when 'cocoa-millet-muesli' -%}#49302B
+{%- when 'fruit-nut-porridge' -%}#C7896A
+{%- when 'the-chai-club-hamper' -%}#1D3A31
+{%- when 'the-grand-desi-hamper' -%}#591521
+{%- else -%}#8A8178{%- endcase -%}
+{%- endif -%}
+{%- when 'backdrop' -%}
+{%- if product.metafields.custom.backdrop_color != blank -%}{{ product.metafields.custom.backdrop_color.value | escape }}{%- else -%}
+{%- case product.handle -%}
+{%- when 'himalayan-salt-makhana' -%}#B9806C
+{%- when 'peri-peri-makhana' -%}#5E160C
+{%- when 'creamy-pepper-makhana' -%}#8D7A58
+{%- when 'mint-masala-makhana' -%}#173B28
+{%- when 'tandoori-tadka-makhana' -%}#63220A
+{%- when 'chana-jor-garam' -%}#6E4308
+{%- when 'bombay-chivda' -%}#0E2F35
+{%- when 'moong-dal-crunch' -%}#5F5412
+{%- when 'masala-methi-mix' -%}#272F0C
+{%- when 'khatta-meetha' -%}#451323
+{%- when 'jowar-masala-puffs' -%}#6D290D
+{%- when 'ragi-chilli-chips' -%}#340D17
+{%- when 'bajra-jeera-bites' -%}#3B4232
+{%- when 'millet-chaat-crisps' -%}#2A1A3D
+{%- when 'choco-almond-bar' -%}#8A5A38
+{%- when 'peanut-jaggery-bar' -%}#5B3607
+{%- when 'coconut-cacao-bar' -%}#7E6A52
+{%- when 'coffee-cashew-bar' -%}#2F1F14
+{%- when 'masala-cashews' -%}#48100A
+{%- when 'nutty-delight-trail-mix' -%}#10261C
+{%- when 'salted-almonds' -%}#1B2C41
+{%- when 'cranberry-seed-mix' -%}#4A0A1C
+{%- when 'besan-laddoo' -%}#7C5205
+{%- when 'til-gur-bites' -%}#41280F
+{%- when 'coconut-nariyal-bites' -%}#8F826A
+{%- when 'cardamom-oat-granola' -%}#31454F
+{%- when 'cocoa-millet-muesli' -%}#201412
+{%- when 'fruit-nut-porridge' -%}#6B4330
+{%- when 'the-chai-club-hamper' -%}#0C1C17
+{%- when 'the-grand-desi-hamper' -%}#2A080E
+{%- else -%}#2A211B{%- endcase -%}
+{%- endif -%}
+{%- when 'hindi' -%}
+{%- if product.metafields.custom.hindi_name != blank -%}{{ product.metafields.custom.hindi_name.value | escape }}{%- else -%}
+{%- case product.handle -%}
+{%- when 'himalayan-salt-makhana' -%}मखाना
+{%- when 'peri-peri-makhana' -%}मखाना
+{%- when 'creamy-pepper-makhana' -%}मखाना
+{%- when 'mint-masala-makhana' -%}पुदीना मखाना
+{%- when 'tandoori-tadka-makhana' -%}तंदूरी तड़का
+{%- when 'chana-jor-garam' -%}चना जोर गरम
+{%- when 'bombay-chivda' -%}चिवड़ा
+{%- when 'moong-dal-crunch' -%}मूंग दाल
+{%- when 'masala-methi-mix' -%}मसाला मेथी
+{%- when 'khatta-meetha' -%}खट्टा मीठा
+{%- when 'jowar-masala-puffs' -%}ज्वार
+{%- when 'ragi-chilli-chips' -%}रागी
+{%- when 'bajra-jeera-bites' -%}बाजरा जीरा
+{%- when 'millet-chaat-crisps' -%}चाट
+{%- when 'choco-almond-bar' -%}चॉको बादाम
+{%- when 'peanut-jaggery-bar' -%}गुड़ मूंगफली
+{%- when 'coconut-cacao-bar' -%}नारियल
+{%- when 'coffee-cashew-bar' -%}कॉफ़ी काजू
+{%- when 'masala-cashews' -%}मसाला काजू
+{%- when 'nutty-delight-trail-mix' -%}मेवा
+{%- when 'salted-almonds' -%}बादाम
+{%- when 'cranberry-seed-mix' -%}मेवा
+{%- when 'besan-laddoo' -%}बेसन लड्डू
+{%- when 'til-gur-bites' -%}तिल गुड़
+{%- when 'coconut-nariyal-bites' -%}नारियल
+{%- when 'cardamom-oat-granola' -%}इलायची
+{%- when 'cocoa-millet-muesli' -%}कोको
+{%- when 'fruit-nut-porridge' -%}नाश्ता
+{%- when 'the-chai-club-hamper' -%}तोहफ़ा
+{%- when 'the-grand-desi-hamper' -%}तोहफ़ा
+{%- else -%}{%- endcase -%}
+{%- endif -%}
+{%- when 'sub' -%}
+{%- if product.metafields.custom.subtitle != blank -%}{{ product.metafields.custom.subtitle.value | escape }}{%- else -%}
+{%- case product.handle -%}
+{%- when 'himalayan-salt-makhana' -%}Roasted makhana
+{%- when 'peri-peri-makhana' -%}Roasted makhana
+{%- when 'creamy-pepper-makhana' -%}Roasted makhana
+{%- when 'mint-masala-makhana' -%}Roasted makhana
+{%- when 'tandoori-tadka-makhana' -%}Roasted makhana
+{%- when 'chana-jor-garam' -%}Spiced flattened chickpeas
+{%- when 'bombay-chivda' -%}Poha and peanut mix
+{%- when 'moong-dal-crunch' -%}Crunchy salted lentils
+{%- when 'masala-methi-mix' -%}Fenugreek namkeen mix
+{%- when 'khatta-meetha' -%}Sweet and sour namkeen
+{%- when 'jowar-masala-puffs' -%}Masala millet puffs
+{%- when 'ragi-chilli-chips' -%}Millet chips
+{%- when 'bajra-jeera-bites' -%}Millet bites
+{%- when 'millet-chaat-crisps' -%}Tangy millet crisps
+{%- when 'choco-almond-bar' -%}Date and oat bar
+{%- when 'peanut-jaggery-bar' -%}Peanut and oat bar
+{%- when 'coconut-cacao-bar' -%}Date and oat bar
+{%- when 'coffee-cashew-bar' -%}Date and oat bar
+{%- when 'masala-cashews' -%}Spiced whole cashews
+{%- when 'nutty-delight-trail-mix' -%}Nut and seed trail mix
+{%- when 'salted-almonds' -%}Roasted whole almonds
+{%- when 'cranberry-seed-mix' -%}Fruit, seed and almond mix
+{%- when 'besan-laddoo' -%}Cardamom gram-flour sweet
+{%- when 'til-gur-bites' -%}Sesame and jaggery bites
+{%- when 'coconut-nariyal-bites' -%}Coconut sweet bites
+{%- when 'cardamom-oat-granola' -%}Oat and almond clusters
+{%- when 'cocoa-millet-muesli' -%}Millet, oats and raisins
+{%- when 'fruit-nut-porridge' -%}Oats, dates and almonds
+{%- when 'the-chai-club-hamper' -%}A hamper for tea time
+{%- when 'the-grand-desi-hamper' -%}The big celebration hamper
+{%- else -%}{%- endcase -%}
+{%- endif -%}
+{%- when 'no' -%}
+{%- if product.metafields.custom.index_number != blank -%}{{ product.metafields.custom.index_number.value | escape }}{%- else -%}
+{%- case product.handle -%}
+{%- when 'himalayan-salt-makhana' -%}01
+{%- when 'peri-peri-makhana' -%}02
+{%- when 'creamy-pepper-makhana' -%}03
+{%- when 'mint-masala-makhana' -%}04
+{%- when 'tandoori-tadka-makhana' -%}05
+{%- when 'chana-jor-garam' -%}06
+{%- when 'bombay-chivda' -%}07
+{%- when 'moong-dal-crunch' -%}08
+{%- when 'masala-methi-mix' -%}09
+{%- when 'khatta-meetha' -%}10
+{%- when 'jowar-masala-puffs' -%}11
+{%- when 'ragi-chilli-chips' -%}12
+{%- when 'bajra-jeera-bites' -%}13
+{%- when 'millet-chaat-crisps' -%}14
+{%- when 'choco-almond-bar' -%}15
+{%- when 'peanut-jaggery-bar' -%}16
+{%- when 'coconut-cacao-bar' -%}17
+{%- when 'coffee-cashew-bar' -%}18
+{%- when 'masala-cashews' -%}19
+{%- when 'nutty-delight-trail-mix' -%}20
+{%- when 'salted-almonds' -%}21
+{%- when 'cranberry-seed-mix' -%}22
+{%- when 'besan-laddoo' -%}23
+{%- when 'til-gur-bites' -%}24
+{%- when 'coconut-nariyal-bites' -%}25
+{%- when 'cardamom-oat-granola' -%}26
+{%- when 'cocoa-millet-muesli' -%}27
+{%- when 'fruit-nut-porridge' -%}28
+{%- when 'the-chai-club-hamper' -%}29
+{%- when 'the-grand-desi-hamper' -%}30
+{%- else -%}{%- endcase -%}
+{%- endif -%}
+{%- when 'known' -%}
+{%- case product.handle -%}
+{%- when 'himalayan-salt-makhana' -%}true
+{%- when 'peri-peri-makhana' -%}true
+{%- when 'creamy-pepper-makhana' -%}true
+{%- when 'mint-masala-makhana' -%}true
+{%- when 'tandoori-tadka-makhana' -%}true
+{%- when 'chana-jor-garam' -%}true
+{%- when 'bombay-chivda' -%}true
+{%- when 'moong-dal-crunch' -%}true
+{%- when 'masala-methi-mix' -%}true
+{%- when 'khatta-meetha' -%}true
+{%- when 'jowar-masala-puffs' -%}true
+{%- when 'ragi-chilli-chips' -%}true
+{%- when 'bajra-jeera-bites' -%}true
+{%- when 'millet-chaat-crisps' -%}true
+{%- when 'choco-almond-bar' -%}true
+{%- when 'peanut-jaggery-bar' -%}true
+{%- when 'coconut-cacao-bar' -%}true
+{%- when 'coffee-cashew-bar' -%}true
+{%- when 'masala-cashews' -%}true
+{%- when 'nutty-delight-trail-mix' -%}true
+{%- when 'salted-almonds' -%}true
+{%- when 'cranberry-seed-mix' -%}true
+{%- when 'besan-laddoo' -%}true
+{%- when 'til-gur-bites' -%}true
+{%- when 'coconut-nariyal-bites' -%}true
+{%- when 'cardamom-oat-granola' -%}true
+{%- when 'cocoa-millet-muesli' -%}true
+{%- when 'fruit-nut-porridge' -%}true
+{%- when 'the-chai-club-hamper' -%}true
+{%- when 'the-grand-desi-hamper' -%}true
+{%- else -%}{%- endcase -%}
+{%- when 'back' -%}
+{%- case product.handle -%}
+{%- when 'himalayan-salt-makhana' -%}true
+{%- when 'peri-peri-makhana' -%}true
+{%- when 'creamy-pepper-makhana' -%}true
+{%- when 'mint-masala-makhana' -%}true
+{%- when 'tandoori-tadka-makhana' -%}true
+{%- when 'chana-jor-garam' -%}true
+{%- when 'bombay-chivda' -%}true
+{%- when 'moong-dal-crunch' -%}true
+{%- when 'masala-methi-mix' -%}true
+{%- when 'khatta-meetha' -%}true
+{%- when 'jowar-masala-puffs' -%}true
+{%- when 'ragi-chilli-chips' -%}true
+{%- when 'bajra-jeera-bites' -%}true
+{%- when 'millet-chaat-crisps' -%}true
+{%- when 'choco-almond-bar' -%}true
+{%- when 'peanut-jaggery-bar' -%}true
+{%- when 'coconut-cacao-bar' -%}true
+{%- when 'coffee-cashew-bar' -%}true
+{%- when 'masala-cashews' -%}true
+{%- when 'nutty-delight-trail-mix' -%}true
+{%- when 'salted-almonds' -%}true
+{%- when 'cranberry-seed-mix' -%}true
+{%- when 'besan-laddoo' -%}true
+{%- when 'til-gur-bites' -%}true
+{%- when 'coconut-nariyal-bites' -%}true
+{%- when 'cardamom-oat-granola' -%}true
+{%- when 'cocoa-millet-muesli' -%}true
+{%- when 'fruit-nut-porridge' -%}true
+{%- when 'the-chai-club-hamper' -%}
+{%- when 'the-grand-desi-hamper' -%}
+{%- else -%}{%- endcase -%}
+{%- endcase -%}

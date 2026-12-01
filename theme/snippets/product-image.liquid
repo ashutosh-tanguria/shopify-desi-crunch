@@ -1,0 +1,17 @@
+{%- comment -%} Merchant media first; bundled concept render for the 30 known handles; neutral placeholder otherwise. {%- endcomment -%}
+{%- capture known -%}{%- render 'flavour', product: product, field: 'known' -%}{%- endcapture -%}
+{%- assign w = width | default: 900 -%}
+{%- assign load = loading | default: 'lazy' -%}
+{%- if kind == 'food' -%}
+  {%- if product.images.size > 1 -%}
+    {{ product.images[1] | image_url: width: w | image_tag: class: 'food', alt: '', loading: 'lazy', widths: '360,540,720,900', sizes: '(max-width: 900px) 50vw, 25vw' }}
+  {%- elsif product.featured_media == blank and known == 'true' -%}
+    <img class="food" src="{{ product.handle | append: '-food.webp' | asset_url }}" alt="" width="900" height="900" loading="lazy">
+  {%- endif -%}
+{%- elsif product.featured_media != blank -%}
+  {{ product.featured_media | image_url: width: w | image_tag: class: 'pack', alt: product.title, loading: load, widths: '360,540,720,900', sizes: '(max-width: 900px) 50vw, 25vw' }}
+{%- elsif known == 'true' -%}
+  <img class="pack" src="{{ product.handle | append: '.webp' | asset_url }}" alt="{{ product.title | escape }} concept pack render" width="900" height="1200" loading="{{ load }}">
+{%- else -%}
+  {{ 'product-1' | placeholder_svg_tag: 'pack' }}
+{%- endif -%}

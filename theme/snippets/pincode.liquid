@@ -1,0 +1,5 @@
+<form class="pin" data-pin-form novalidate>
+  <label for="Pin-{{ id | default: 'main' }}">Check delivery to your pincode</label>
+  <div class="inline"><input id="Pin-{{ id | default: 'main' }}" name="pin" type="text" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="6-digit pincode"><button class="btn btn--sm" type="submit">Check</button></div>
+  <p role="status" data-pin-result></p>
+</form>
