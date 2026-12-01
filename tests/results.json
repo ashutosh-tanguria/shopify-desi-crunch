@@ -1,0 +1,656 @@
+{
+ "passed": 130,
+ "total": 130,
+ "results": [
+  {
+   "check": "desktop: catalogue has 30 products and 58 variants",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: 73 routes render, one h1 each, no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: no broken images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: mega menu opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: Escape closes mega menu",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: mega link navigates and closes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: hero pick swaps pack, name and link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: flavour mood tabs filter products",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: shop lists 30",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: text filter narrows results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: flavour filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: price filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: active filter chips shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: clear filters restores 30",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: price sort ascending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: predictive search returns results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: keyboard opens a search result",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: search submits to results page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: empty search message",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: variant changes price and SKU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: twin variant shows twin-pack image",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: thumbnail shows back of pack",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: enlarge opens lightbox",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: quantity clamps to stock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: add to bag opens drawer with quantity 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: subscription option previews plan without charging",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: pincode rejects invalid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: pincode sample serviceable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: sold-out variant cannot be added",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: pair adds both",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: recently viewed appears",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: quick view opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: quick view adds to bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: shipping \u20b949 below threshold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: DESI10 applies 10%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: invalid code keeps valid one",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: free shipping above \u20b9599 after discount",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: bag persists after reload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: remove empties bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: wishlist stores product",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: wishlist persists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: wishlist add all",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: wishlist remove updates page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box excludes gifts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: add box disabled until full",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box fills 4/4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box saving 5%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box persists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: changing size keeps scroll position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: fill the rest completes box of 6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: cannot shrink below contents",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box added to bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box saving removed when box incomplete",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box shelf filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box flavour filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: subscription total labels cadence",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: subscription preview modal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: one-time box adds to bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: enquiry blocks empty submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: enquiry validates and states nothing sent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: tracking replies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: newsletter replies honestly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: clear saved data",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: survives corrupt saved data",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: no console errors or failed requests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: catalogue has 30 products and 58 variants",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: 73 routes render, one h1 each, no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: no broken images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: menu drawer opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: page behind menu is inert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: menu link navigates and closes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: hero pick swaps pack, name and link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: flavour mood tabs filter products",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: shop lists 30",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: text filter narrows results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: flavour filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: price filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: active filter chips shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: clear filters restores 30",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: price sort ascending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: predictive search returns results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: keyboard opens a search result",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: search submits to results page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: empty search message",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: variant changes price and SKU",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: twin variant shows twin-pack image",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: thumbnail shows back of pack",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: enlarge opens lightbox",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: quantity clamps to stock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: add to bag opens drawer with quantity 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: subscription option previews plan without charging",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: pincode rejects invalid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: pincode sample serviceable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: sold-out variant cannot be added",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: pair adds both",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: recently viewed appears",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: quick view opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: quick view adds to bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: shipping \u20b949 below threshold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: DESI10 applies 10%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: invalid code keeps valid one",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: free shipping above \u20b9599 after discount",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: bag persists after reload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: remove empties bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: wishlist stores product",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: wishlist persists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: wishlist add all",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: wishlist remove updates page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box excludes gifts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: add box disabled until full",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box fills 4/4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box saving 5%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box persists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: changing size keeps scroll position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: fill the rest completes box of 6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: cannot shrink below contents",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box added to bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box saving removed when box incomplete",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box shelf filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box flavour filter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: subscription total labels cadence",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: subscription preview modal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: one-time box adds to bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: enquiry blocks empty submit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: enquiry validates and states nothing sent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: tracking replies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: newsletter replies honestly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: clear saved data",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: survives corrupt saved data",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: no console errors or failed requests",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

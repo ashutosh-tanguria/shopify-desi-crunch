@@ -1,0 +1,17 @@
+{
+  "name": "desi-crunch-storefront",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "python3 -m http.server 8080 --directory demo",
+    "theme:preview": "python3 tests/liquid_preview.py 8777",
+    "test": "python3 tools/check.py && python3 tests/e2e.py && python3 tests/theme_e2e.py",
+    "vendor:gsap": "node tools/vendor-gsap.mjs",
+    "vendor:gsap:off": "node tools/vendor-gsap.mjs --off",
+    "package": "python3 tools/package.py"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5"
+  }
+}

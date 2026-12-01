@@ -1,0 +1,196 @@
+{
+ "passed": 38,
+ "total": 38,
+ "results": [
+  {
+   "check": "desktop: 16 pages render with one h1, no overflow, no broken images",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "desktop: navigation opens and Escape closes it",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: hero picker swaps flavour",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: flavour mood tabs switch panels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: predictive search and keyboard selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: variant updates price, SKU, gallery and URL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: add to bag with quantity opens drawer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: drawer quantity and remove use cart/change.js",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: recommendations load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: recently viewed appears",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: pincode form validates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: filter drawer opens, closes and is returned to the form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: sort submits Shopify sort_by",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: quick view adds to bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: wishlist saves, lists and removes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box builder fills, persists and adds 4 tagged packs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: box surprise, size guard and clear",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: cart page has checkout and removes lines in place",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "desktop: no console or page errors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "mobile: 16 pages render with one h1, no overflow, no broken images",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "mobile: navigation opens and Escape closes it",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: hero picker swaps flavour",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: flavour mood tabs switch panels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: predictive search and keyboard selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: variant updates price, SKU, gallery and URL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: add to bag with quantity opens drawer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: drawer quantity and remove use cart/change.js",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: recommendations load",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: recently viewed appears",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: pincode form validates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: filter drawer opens, closes and is returned to the form",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: sort submits Shopify sort_by",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: quick view adds to bag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: wishlist saves, lists and removes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box builder fills, persists and adds 4 tagged packs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: box surprise, size guard and clear",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: cart page has checkout and removes lines in place",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mobile: no console or page errors",
+   "ok": true,
+   "detail": "[]"
+  }
+ ]
+}
