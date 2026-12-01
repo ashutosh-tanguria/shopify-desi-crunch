@@ -1,0 +1,5 @@
+<header class="phead"><div class="wrap article-wrap">{% render 'crumbs', title: article.title, parent_title: blog.title, parent_url: blog.url %}<h1 class="h-xl">{{ article.title | escape }}</h1><p class="lede">{{ article.published_at | date: '%d %B %Y' }}{% if article.author != blank %} · {{ article.author | escape }}{% endif %}</p></div></header>
+{%- if article.image -%}<div class="article-hero">{{ article.image | image_url: width: 2000 | image_tag: loading: 'eager' }}</div>{%- endif -%}
+<article class="wrap sec article-wrap"><div class="prose">{{ article.content }}</div><p style="margin-top:36px"><a class="link" href="{{ blog.url }}">Back to the journal {% render 'icon', name: 'arrow' %}</a></p></article>
+<script type="application/ld+json">{{ article | structured_data }}</script>
+{% schema %}{"name":"Journal article","settings":[]}{% endschema %}

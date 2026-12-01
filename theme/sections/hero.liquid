@@ -1,0 +1,72 @@
+{%- comment -%} Each pick uses a block, or the bundled five flavours when no blocks exist. Prices only show for real products. {%- endcomment -%}
+{%- liquid
+  assign defaults = 'peri-peri-makhana|#6E1A0E|PERI PERI|mk-peri|chilli|Peri Peri Makhana~mint-masala-makhana|#12402A|PUDINA|mk-mint|mint|Mint Masala Makhana~chana-jor-garam|#8A5606|GARAM|chana|curry|Chana Jor Garam~besan-laddoo|#9A5F02|LADDOO|laddoo|cardamom|Besan Laddoo~masala-cashews|#4E0F09|KAJU|cashew|curry|Masala Cashews' | split: '~'
+  assign count = section.blocks.size
+  if count == 0
+    assign count = defaults.size
+  endif
+-%}
+{%- capture picks -%}
+{%- for i in (1..count) -%}
+  {%- liquid
+    assign index = i | minus: 1
+    if section.blocks.size > 0
+      assign b = section.blocks[index]
+      assign p = b.settings.product
+      assign bg = b.settings.background
+      assign word = b.settings.word
+      assign handle = p.handle
+      assign fallback_name = b.settings.word
+      assign s1 = 'sp-mk-salt'
+      assign s2 = 'sp-cardamom'
+    else
+      assign parts = defaults[index] | split: '|'
+      assign handle = parts[0]
+      assign p = all_products[handle]
+      assign bg = parts[1]
+      assign word = parts[2]
+      assign s1 = 'sp-' | append: parts[3]
+      assign s2 = 'sp-' | append: parts[4]
+      assign fallback_name = parts[5]
+    endif
+    if p.handle != blank and p.title != blank
+      assign name = p.title
+      assign link = p.url
+      assign meta = p.type
+    else
+      assign name = fallback_name
+      assign link = routes.all_products_collection_url
+      assign meta = ''
+    endif
+  -%}
+  {%- capture s1_url -%}{%- if section.blocks.size > 0 and b.settings.sprite_a != blank -%}{{ b.settings.sprite_a | image_url: width: 520 }}{%- else -%}{{ s1 | append: '.webp' | asset_url }}{%- endif -%}{%- endcapture -%}
+  {%- capture s2_url -%}{%- if section.blocks.size > 0 and b.settings.sprite_b != blank -%}{{ b.settings.sprite_b | image_url: width: 520 }}{%- else -%}{{ s2 | append: '.webp' | asset_url }}{%- endif -%}{%- endcapture -%}
+  {%- capture pack_url -%}{%- if p.featured_media != blank -%}{{ p.featured_media | image_url: width: 900 }}{%- elsif handle != blank -%}{{ handle | append: '.webp' | asset_url }}{%- endif -%}{%- endcapture -%}
+  {%- capture hindi -%}{%- if p.handle != blank -%}{%- render 'flavour', product: p, field: 'hindi' -%}{%- endif -%}{%- endcapture -%}
+  {%- capture no -%}{%- if p.handle != blank -%}{%- render 'flavour', product: p, field: 'no' -%}{%- endif -%}{%- endcapture -%}
+  {%- capture cta -%}Shop {% if p.price %}{% if no != blank %}No. {{ no }}{% else %}now{% endif %} · {{ p.price | money_without_trailing_zeros }}{% else %}now{% endif %}{%- endcapture -%}
+  {%- if forloop.first -%}
+    {%- assign first_bg = bg -%}{%- assign first_word = word -%}{%- assign first_hindi = hindi -%}{%- assign first_name = name -%}{%- assign first_meta = meta -%}{%- assign first_link = link -%}{%- assign first_cta = cta -%}{%- assign first_pack = pack_url -%}{%- assign first_s1 = s1_url -%}{%- assign first_s2 = s2_url -%}
+  {%- endif -%}
+  <button class="pick" type="button" style="--dot:{% if p.handle != blank %}{% render 'flavour', product: p, field: 'color' %}{% else %}{{ bg }}{% endif %}" aria-pressed="{{ forloop.first }}" aria-label="{{ name | escape }}" data-bg="{{ bg }}" data-word="{{ word | escape }}" data-deva="{{ hindi }}" data-pack="{{ pack_url }}" data-s1="{{ s1_url }}" data-s2="{{ s2_url }}" data-name="{{ name | escape }}" data-meta="{{ meta | escape }}" data-url="{{ link }}" data-cta="{{ cta | escape }}" {% if section.blocks.size > 0 %}{{ b.shopify_attributes }}{% endif %}><span>{% if no != blank %}{{ no }}{% else %}{{ i }}{% endif %}</span></button>
+{%- endfor -%}
+{%- endcapture -%}
+<section class="hero" data-hero style="--bg:{{ first_bg }}" aria-label="Featured flavours">
+  <div class="hero-word" aria-hidden="true"><span data-hero-word>{{ first_word | escape }}</span><span data-hero-deva>{{ first_hindi }}</span></div>
+  {%- assign layout = 'a,d-mid,37,17,8.5,46~b,d-mid,87,20,10,60~a,d-back,45,66,6,18~b,d-back,78,9,5.5,14~a,d-front,91,62,15,95~a,d-mid,80,70,7.5,52~b,d-mid,40,43,6.5,34~a,d-back,66,13,4.5,12~b,d-front,31,74,12,110' | split: '~' -%}
+  {%- for row in layout -%}{%- assign s = row | split: ',' -%}
+    <div class="sprite {{ s[1] }}" data-depth="{{ s[5] }}" style="left:{{ s[2] }}%;top:{{ s[3] }}%;width:{{ s[4] }}%" aria-hidden="true"><img data-slot="{{ s[0] }}" src="{% if s[0] == 'a' %}{{ first_s1 }}{% else %}{{ first_s2 }}{% endif %}" alt=""></div>
+  {%- endfor -%}
+  <div class="hero-stage"><button class="hero-pack" type="button" aria-label="Crunch the pack"><img data-hero-pack src="{{ first_pack }}" alt="{{ first_name | escape }} pack" width="900" height="1200" fetchpriority="high"></button></div>
+  <span class="hero-hint" aria-hidden="true">Tap the pack to crunch</span>
+  <div class="hero-copy">
+    <h1><span class="ln"><span>{{ section.settings.line_1 | escape }}</span></span> <span class="ln"><span>{{ section.settings.line_2 | escape }}</span></span></h1>
+    <p>{{ section.settings.text | escape }}</p>
+    <div class="hero-cta"><a class="btn btn--light" data-hero-cta href="{{ first_link }}"><span>{{ first_cta }}</span>{% render 'icon', name: 'arrow' %}</a><a class="link" href="{{ routes.all_products_collection_url }}">{{ section.settings.all_label | escape }}</a></div>
+  </div>
+  <div class="hero-picks">
+    <div class="hero-now" aria-live="polite"><b data-hero-name>{{ first_name | escape }}</b><span data-hero-meta>{{ first_meta | escape }}</span></div>
+    <div class="picks" role="group" aria-label="Choose a flavour">{{ picks }}</div>
+  </div>
+</section>
+{% schema %}{"name":"Flavour hero","max_blocks":6,"settings":[{"type":"text","id":"line_1","label":"Headline line 1","default":"Thirty ways"},{"type":"text","id":"line_2","label":"Headline line 2","default":"to crunch."},{"type":"textarea","id":"text","label":"Text","default":"Makhana, millets, namkeen and mithai from the Indian pantry. Every flavour gets its own number, colour and place on your shelf."},{"type":"text","id":"all_label","label":"Second link","default":"See everything"}],"blocks":[{"type":"flavour","name":"Flavour","settings":[{"type":"product","id":"product","label":"Product"},{"type":"color","id":"background","label":"Background","default":"#6E1A0E"},{"type":"text","id":"word","label":"Large background word","default":"CRUNCH"},{"type":"image_picker","id":"sprite_a","label":"Floating ingredient 1 (transparent PNG)"},{"type":"image_picker","id":"sprite_b","label":"Floating ingredient 2 (transparent PNG)"}]}],"presets":[{"name":"Flavour hero"}]}{% endschema %}

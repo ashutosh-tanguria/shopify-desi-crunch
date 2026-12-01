@@ -1,0 +1,9 @@
+{% render 'page-head', title: blog.title %}
+{%- paginate blog.articles by 12 -%}
+<section class="wrap sec"><h2 class="sr">Stories</h2><div class="journal">
+  {%- for article in blog.articles -%}
+    <article class="jcard" data-reveal>{%- if article.image -%}<a class="jcard-media" href="{{ article.url }}" tabindex="-1" aria-hidden="true">{{ article.image | image_url: width: 900 | image_tag: loading: 'lazy' }}</a>{%- endif -%}<small>{{ article.published_at | date: '%d %B %Y' }}</small><h3><a href="{{ article.url }}">{{ article.title | escape }}</a></h3><p>{{ article.excerpt_or_content | strip_html | truncate: 120 }}</p><a class="link" href="{{ article.url }}">Read the story {% render 'icon', name: 'arrow' %}</a></article>
+  {%- else -%}<p>New stories are on the way.</p>{%- endfor -%}
+</div>{% render 'pager', paginate: paginate %}</section>
+{%- endpaginate -%}
+{% schema %}{"name":"Journal","settings":[]}{% endschema %}

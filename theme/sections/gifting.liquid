@@ -1,0 +1,10 @@
+<section class="sec"><div class="wrap">
+  <div class="sec-head" data-reveal><div><h2 class="h-lg">{{ section.settings.heading | escape }}</h2></div></div>
+  <div class="gifting">{%- for block in section.blocks -%}
+    <a class="tile" href="{{ block.settings.link | default: routes.all_products_collection_url }}" data-reveal {{ block.shopify_attributes }}>
+      {%- if block.settings.image != blank -%}{{ block.settings.image | image_url: width: 1400 | image_tag: loading: 'lazy' }}{%- else -%}<img src="{{ block.settings.art | append: '.webp' | asset_url }}" alt="" loading="lazy">{%- endif -%}
+      <div class="tile-copy"><h3 class="{% if forloop.first %}h-lg{% else %}h-md{% endif %}">{{ block.settings.title | escape }}</h3><p>{{ block.settings.text | escape }}</p><span class="link">{{ block.settings.label | escape }} {% render 'icon', name: 'arrow' %}</span></div>
+    </a>
+  {%- endfor -%}</div>
+</div></section>
+{% schema %}{"name":"Gifting tiles","max_blocks":2,"settings":[{"type":"text","id":"heading","label":"Heading","default":"Send something worth opening."}],"blocks":[{"type":"tile","name":"Tile","settings":[{"type":"text","id":"title","label":"Title","default":"Gift hampers"},{"type":"text","id":"text","label":"Text","default":"For tea tables and big celebrations."},{"type":"text","id":"label","label":"Link label","default":"Shop hampers"},{"type":"url","id":"link","label":"Link"},{"type":"image_picker","id":"image","label":"Image"},{"type":"select","id":"art","label":"Bundled artwork","default":"cat-gifts","options":[{"value":"cat-gifts","label":"Gift boxes"},{"value":"cat-sweets","label":"Sweets"},{"value":"scene-pantry","label":"Pantry"}]}]}],"presets":[{"name":"Gifting tiles","blocks":[{"type":"tile"}]}]}{% endschema %}

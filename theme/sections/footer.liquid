@@ -1,0 +1,37 @@
+{%- if section.settings.newsletter -%}
+<section class="news"><div class="wrap">
+  <div><h2 class="h-lg">{{ section.settings.news_title | escape }}</h2></div>
+  {%- form 'customer', class: 'form', id: 'NewsletterForm' -%}
+    <input type="hidden" name="contact[tags]" value="newsletter">
+    <label class="lede" for="Newsletter-{{ section.id }}">{{ section.settings.news_text | escape }}</label>
+    <div class="inline"><input id="Newsletter-{{ section.id }}" type="email" name="contact[email]" placeholder="Your email address" autocomplete="email" required><button class="btn" type="submit">Sign up</button></div>
+    {{ form.errors | default_errors }}
+    {%- if form.posted_successfully? -%}<p class="form-note" role="status">Thank you for signing up.</p>{%- endif -%}
+  {%- endform -%}
+</div></section>
+{%- endif -%}
+<footer class="ftr"><div class="wrap">
+  <div class="ftr-grid">
+    <div>
+      <p class="h-md">{{ section.settings.tagline | escape }}</p>
+      {%- if settings.support_email != blank -%}<p style="margin-top:18px"><a href="mailto:{{ settings.support_email | escape }}">{{ settings.support_email | escape }}</a></p>{%- endif -%}
+      {%- if settings.whatsapp != blank -%}<p><a href="https://wa.me/{{ settings.whatsapp | remove: '+' | remove: ' ' | escape }}" rel="noopener">WhatsApp support</a></p>{%- endif -%}
+    </div>
+    {%- for block in section.blocks -%}
+      <div class="ftr-col" {{ block.shopify_attributes }}><h2>{{ block.settings.title | escape }}</h2>{%- for link in block.settings.menu.links -%}<a href="{{ link.url }}">{{ link.title | escape }}</a>{%- endfor -%}</div>
+    {%- else -%}
+      <div class="ftr-col"><h2>Shop</h2><a href="{{ routes.all_products_collection_url }}">All products</a>{%- assign handles = 'makhana,namkeen,millet,bars,trail,sweets,breakfast,gifts' | split: ',' -%}{%- for h in handles -%}{%- if collections[h].url != blank -%}<a href="{{ collections[h].url }}">{{ collections[h].title | escape }}</a>{%- endif -%}{%- endfor -%}</div>
+    {%- endfor -%}
+    <div class="ftr-col"><h2>Help</h2>
+      {%- assign help = 'about,ingredients,manufacturing,quality,corporate,bulk,distributor,locator,contact,faq,tracking' | split: ',' -%}
+      {%- if section.blocks.size == 0 -%}{%- for h in help -%}{%- if pages[h].url != blank -%}<a href="{{ pages[h].url }}">{{ pages[h].title | escape }}</a>{%- endif -%}{%- endfor -%}{%- endif -%}
+      {%- for policy in shop.policies -%}<a href="{{ policy.url }}">{{ policy.title | escape }}</a>{%- endfor -%}
+      <a href="{{ routes.search_url }}">Search</a>
+    </div>
+  </div>
+  <div class="ftr-mark" aria-hidden="true">{% render 'wordmark' %}</div>
+  <div class="ftr-bottom"><span>© {{ 'now' | date: '%Y' }} {{ shop.name | escape }}{% if section.settings.disclaimer != blank %}. {{ section.settings.disclaimer | escape }}{% endif %}</span>
+    <span>{{ localization.country.name | escape }} · {{ cart.currency.iso_code }}</span></div>
+  {%- if section.settings.payment_icons -%}<div class="ftr-bottom">{%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag: class: 'pay' }}{%- endfor -%}</div>{%- endif -%}
+</div></footer>
+{% schema %}{"name":"Footer","max_blocks":2,"settings":[{"type":"checkbox","id":"newsletter","label":"Show newsletter","default":true},{"type":"text","id":"news_title","label":"Newsletter heading","default":"A letter from the pantry."},{"type":"text","id":"news_text","label":"Newsletter text","default":"New flavours, pairing ideas and the occasional recipe."},{"type":"text","id":"tagline","label":"Brand line","default":"Desi roots. Modern cravings."},{"type":"text","id":"disclaimer","label":"Footer disclaimer","default":"Concept catalogue. Replace sample product information before selling."},{"type":"checkbox","id":"payment_icons","label":"Show enabled payment icons","default":false}],"blocks":[{"type":"menu","name":"Link menu","settings":[{"type":"text","id":"title","label":"Heading","default":"Explore"},{"type":"link_list","id":"menu","label":"Menu"}]}]}{% endschema %}

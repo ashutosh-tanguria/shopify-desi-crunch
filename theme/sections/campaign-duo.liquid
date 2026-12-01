@@ -1,0 +1,25 @@
+{%- assign box_page = pages['build-a-box'] -%}
+{%- assign sub_page = pages['subscription'] -%}
+{%- if section.settings.show_box -%}
+<section class="split teaser">
+  <div class="split-copy" data-reveal><h2 class="h-xl">{{ section.settings.box_title | escape }}</h2><p class="lede">{{ section.settings.box_text | escape }}</p>
+    <ol class="steps"><li><b>1</b>Choose how big</li><li><b>2</b>Fill every slot</li><li><b>3</b>Add it to your bag</li></ol>
+    <a class="btn btn--light" href="{{ section.settings.box_link | default: box_page.url | default: routes.all_products_collection_url }}"><span>{{ section.settings.box_button | escape }}</span>{% render 'icon', name: 'arrow' %}</a></div>
+  <div class="split-art" data-tray-fill>
+    {%- if section.settings.box_image != blank -%}{{ section.settings.box_image | image_url: width: 1200 | image_tag: loading: 'lazy' }}
+    {%- else -%}<div class="tray" style="--cols:3">
+      {%- if section.settings.box_collection.products.size > 0 -%}{%- for p in section.settings.box_collection.products limit: 6 -%}<div class="slot">{% render 'product-image', product: p, width: 360 %}</div>{%- endfor -%}
+      {%- else -%}{%- assign picks = 'peri-peri-makhana,besan-laddoo,bombay-chivda,salted-almonds,mint-masala-makhana,millet-chaat-crisps' | split: ',' -%}{%- for h in picks -%}<div class="slot"><img src="{{ h | append: '.webp' | asset_url }}" alt="" loading="lazy" width="900" height="1200"></div>{%- endfor -%}{%- endif -%}
+    </div>{%- endif -%}
+  </div>
+</section>
+{%- endif -%}
+{%- if section.settings.show_sub -%}
+<section class="split rhythm">
+  <div class="split-art">{%- if section.settings.sub_image != blank -%}{{ section.settings.sub_image | image_url: width: 1400 | image_tag: loading: 'lazy' }}{%- else -%}<img src="{{ 'scene-subscribe.webp' | asset_url }}" alt="Three snack packs arranged on a plinth" loading="lazy" width="1400" height="1400">{%- endif -%}</div>
+  <div class="split-copy" data-reveal><h2 class="h-xl">{{ section.settings.sub_title | escape }}</h2><p class="lede">{{ section.settings.sub_text | escape }}</p>
+    <div class="plans">{%- assign plans = 'Weekly,Fortnightly,Monthly' | split: ',' -%}{%- for plan in plans -%}<a href="{{ section.settings.sub_link | default: sub_page.url | default: routes.all_products_collection_url }}"><b>{{ plan }}</b><span>See options</span></a>{%- endfor -%}</div>
+    <a class="btn btn--light" href="{{ section.settings.sub_link | default: sub_page.url | default: routes.all_products_collection_url }}"><span>{{ section.settings.sub_button | escape }}</span>{% render 'icon', name: 'arrow' %}</a></div>
+</section>
+{%- endif -%}
+{% schema %}{"name":"Box and subscription","settings":[{"type":"checkbox","id":"show_box","label":"Show snack box block","default":true},{"type":"text","id":"box_title","label":"Box heading","default":"Your box. Your rules."},{"type":"textarea","id":"box_text","label":"Box text","default":"Pick 4, 6, 8 or 12 packs. Mix the fiery with the sweet and watch the box fill up as you go."},{"type":"text","id":"box_button","label":"Box button","default":"Build your box"},{"type":"url","id":"box_link","label":"Box link"},{"type":"collection","id":"box_collection","label":"Packs shown in tray"},{"type":"image_picker","id":"box_image","label":"Replace tray with image"},{"type":"checkbox","id":"show_sub","label":"Show subscription block","default":true},{"type":"text","id":"sub_title","label":"Subscription heading","default":"Never meet an empty dabba."},{"type":"textarea","id":"sub_text","label":"Subscription text","default":"Choose a delivery rhythm on eligible products."},{"type":"text","id":"sub_button","label":"Subscription button","default":"Explore subscriptions"},{"type":"url","id":"sub_link","label":"Subscription link"},{"type":"image_picker","id":"sub_image","label":"Subscription image"}],"presets":[{"name":"Box and subscription"}]}{% endschema %}

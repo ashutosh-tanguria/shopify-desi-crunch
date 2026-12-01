@@ -1,0 +1,7 @@
+<section class="campaign">
+  {%- if section.settings.image != blank -%}{{ section.settings.image | image_url: width: 2400 | image_tag: widths: '750,1100,1600,2000,2400', sizes: '100vw', loading: 'lazy', data-parallax: '0.1' }}
+  {%- else -%}<img src="{{ section.settings.fallback_art | append: '.webp' | asset_url }}" alt="" loading="lazy" data-parallax="0.1" width="2000" height="1150">{%- endif -%}
+  <div class="wrap"><div data-reveal><h2 class="h-xl">{{ section.settings.heading | escape }}</h2><p class="lede">{{ section.settings.description | escape }}</p>
+    {%- if section.settings.button != blank -%}<a class="btn btn--light" href="{{ section.settings.link | default: routes.all_products_collection_url }}"><span>{{ section.settings.button | escape }}</span>{% render 'icon', name: 'arrow' %}</a>{%- endif -%}</div></div>
+</section>
+{% schema %}{"name":"Full-width campaign","settings":[{"type":"text","id":"heading","label":"Heading","default":"Four o’clock, sorted."},{"type":"textarea","id":"description","label":"Text","default":"Put the water on. The snacks bring the rest of the table."},{"type":"text","id":"button","label":"Button","default":"Explore the collection"},{"type":"url","id":"link","label":"Link"},{"type":"image_picker","id":"image","label":"Image"},{"type":"select","id":"fallback_art","label":"Bundled artwork","default":"scene-chai","options":[{"value":"scene-chai","label":"Chai table"},{"value":"scene-pantry","label":"Pantry shelf"},{"value":"cat-gifts","label":"Gift hampers"}]}],"presets":[{"name":"Full-width campaign"}]}{% endschema %}

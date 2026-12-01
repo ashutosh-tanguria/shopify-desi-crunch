@@ -1,0 +1,15 @@
+{% render 'page-head', title: page.title, text: section.settings.description %}
+<section class="wrap sec"><div class="formgrid">
+  <div class="feature-media" style="aspect-ratio:4/5">{%- if section.settings.image != blank -%}{{ section.settings.image | image_url: width: 1000 | image_tag: loading: 'lazy' }}{%- else -%}<img src="{% if section.settings.b2b %}{{ 'cat-gifts.webp' | asset_url }}{% else %}{{ 'cat-namkeen.webp' | asset_url }}{% endif %}" alt="" loading="lazy">{%- endif -%}</div>
+  {%- form 'contact', class: 'form' -%}
+    {%- if form.posted_successfully? -%}<p class="notice" role="status">Thank you. Your enquiry has been sent.</p>{%- endif -%}
+    {{ form.errors | default_errors }}
+    {%- if page.content != blank -%}<div class="prose">{{ page.content }}</div>{%- endif -%}
+    <div class="form-2"><label class="field">Your name<input name="contact[name]" type="text" autocomplete="name" required></label><label class="field">Email<input name="contact[email]" type="email" autocomplete="email" required></label></div>
+    {%- if section.settings.b2b -%}<div class="form-2"><label class="field">Company or organisation<input name="contact[company]" type="text" autocomplete="organization" required></label><label class="field">Quantity (minimum {{ section.settings.minimum }})<input name="contact[quantity]" type="number" min="{{ section.settings.minimum }}" required></label><label class="field">Delivery city<input name="contact[location]" type="text" required></label><label class="field">Needed by<input name="contact[date]" type="date" required></label></div>{%- endif -%}
+    <label class="field">Phone (optional)<input name="contact[phone]" type="tel" autocomplete="tel"></label>
+    <label class="field">Message<textarea name="contact[body]" maxlength="2000" required></textarea></label>
+    <button class="btn btn--block" type="submit"><span>Send enquiry</span>{% render 'icon', name: 'arrow' %}</button>
+  {%- endform -%}
+</div></section>
+{% schema %}{"name":"Contact and B2B form","settings":[{"type":"textarea","id":"description","label":"Description","default":"Tell us what you need."},{"type":"checkbox","id":"b2b","label":"Show business fields","default":false},{"type":"range","id":"minimum","label":"Minimum order","min":5,"max":100,"step":5,"default":25},{"type":"image_picker","id":"image","label":"Image"}]}{% endschema %}

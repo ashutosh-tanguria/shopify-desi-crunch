@@ -1,0 +1,66 @@
+{%- liquid
+  assign box_page = pages['build-a-box']
+  assign sub_page = pages['subscription']
+  assign wish_page = pages['wishlist']
+  assign handles = 'makhana,namkeen,millet,bars,trail,sweets,breakfast,gifts' | split: ','
+  assign gifts = collections['gifts']
+-%}
+<header class="hdr">
+  <div class="hdr-in">
+    <div class="hdr-nav">
+      <button class="icon-btn only-s" type="button" data-menu aria-label="Open menu" aria-expanded="false">{% render 'icon', name: 'menu' %}</button>
+      <button class="only-l" type="button" data-mega aria-expanded="false" aria-controls="Mega">Shop</button>
+      {%- if section.settings.menu != blank and section.settings.menu.links.size > 0 -%}
+        {%- for link in section.settings.menu.links limit: 3 -%}<a class="only-l{% if forloop.index > 1 %} l-opt{% endif %}" href="{{ link.url }}">{{ link.title | escape }}</a>{%- endfor -%}
+      {%- else -%}
+        {%- if box_page.url != blank -%}<a class="only-l" href="{{ box_page.url }}">Build a box</a>{%- endif -%}
+        {%- if sub_page.url != blank -%}<a class="only-l l-opt" href="{{ sub_page.url }}">Subscribe</a>{%- endif -%}
+        {%- if gifts.url != blank -%}<a class="only-l l-opt" href="{{ gifts.url }}">Gifting</a>{%- endif -%}
+      {%- endif -%}
+    </div>
+    <a class="hdr-logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }} home">
+      {%- if settings.logo != blank -%}{{ settings.logo | image_url: width: 360 | image_tag: alt: shop.name, loading: 'eager' }}{%- else -%}{% render 'wordmark' %}{%- endif -%}
+    </a>
+    <div class="hdr-tools">
+      <button class="t only-l" type="button" data-search>Search</button>
+      <button class="icon-btn only-s" type="button" data-search aria-label="Search">{% render 'icon', name: 'search' %}</button>
+      {%- if shop.customer_accounts_enabled -%}<a class="t only-l l-opt" href="{{ routes.account_url }}">Account</a>{%- endif -%}
+      {%- if wish_page.url != blank -%}<a class="t only-l" href="{{ wish_page.url }}">Saved <span class="count">(<span data-wish-count>0</span>)</span></a>{%- endif -%}
+      <a class="t only-l" href="{{ routes.cart_url }}" data-cart-open>Bag <span class="count">(<span data-cart-count>{{ cart.item_count }}</span>)</span></a>
+      <a class="icon-btn only-s" href="{{ routes.cart_url }}" data-cart-open aria-label="Open bag" style="position:relative">{% render 'icon', name: 'bag' %}<span class="badge-n" data-cart-count>{{ cart.item_count }}</span></a>
+    </div>
+  </div>
+  <nav class="mega" id="Mega" aria-label="Shop menu" hidden>
+    <div class="mega-grid">
+      {%- for h in handles -%}
+        {%- assign c = collections[h] -%}
+        {%- if c.url != blank -%}
+          {%- assign asset = 'cat-' | append: h | append: '.webp' -%}
+          <a class="mega-cat" href="{{ c.url }}">
+            {%- if c.image != blank -%}{{ c.image | image_url: width: 400 | image_tag: alt: '', loading: 'lazy' }}{%- else -%}<img src="{{ asset | asset_url }}" alt="" loading="lazy" width="1500" height="1150">{%- endif -%}
+            <b>{{ c.title | escape }}</b><small>{{ c.products_count }} products</small>
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+      <div class="mega-side">
+        <a href="{{ routes.all_products_collection_url }}">Shop everything</a>
+        {%- for link in section.settings.categories.links -%}<a href="{{ link.url }}">{{ link.title | escape }}</a>{%- endfor -%}
+      </div>
+    </div>
+  </nav>
+</header>
+<template id="dc-menu">
+  <nav class="menu-links" aria-label="Mobile">
+    <a href="{{ routes.all_products_collection_url }}">Shop all</a>
+    {%- for h in handles -%}{%- assign c = collections[h] -%}{%- if c.url != blank -%}<a href="{{ c.url }}">{{ c.title | escape }}<small>{{ c.products_count }}</small></a>{%- endif -%}{%- endfor -%}
+    {%- if box_page.url != blank -%}<a href="{{ box_page.url }}">Build a box</a>{%- endif -%}
+    {%- if sub_page.url != blank -%}<a href="{{ sub_page.url }}">Subscribe</a>{%- endif -%}
+  </nav>
+  <div class="menu-sub">
+    {%- for link in section.settings.menu.links -%}<a href="{{ link.url }}">{{ link.title | escape }}</a>{%- endfor -%}
+    {%- for link in section.settings.categories.links -%}<a href="{{ link.url }}">{{ link.title | escape }}</a>{%- endfor -%}
+    {%- if wish_page.url != blank -%}<a href="{{ wish_page.url }}">Saved</a>{%- endif -%}
+    {%- if shop.customer_accounts_enabled -%}<a href="{{ routes.account_url }}">Account</a>{%- endif -%}
+  </div>
+</template>
+{% schema %}{"name":"Header","class":"dc-header","settings":[{"type":"link_list","id":"menu","label":"Header links (first 3 show on desktop)"},{"type":"link_list","id":"categories","label":"Extra shop menu links"}]}{% endschema %}

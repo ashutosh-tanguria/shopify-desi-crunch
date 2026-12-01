@@ -1,0 +1,17 @@
+{%- assign chosen = section.settings.collection | default: collections.all -%}
+{%- if section.settings.layout == 'rail' -%}
+<section class="rail" data-rail aria-label="{{ section.settings.heading | escape }}"><div class="rail-pin">
+  <div class="wrap" style="width:100%"><div class="sec-head"><div><h2 class="h-lg">{{ section.settings.heading | escape }}</h2></div><a class="link" href="{{ chosen.url | default: routes.all_products_collection_url }}">{{ section.settings.link_label | escape }} {% render 'icon', name: 'arrow' %}</a></div></div>
+  <div class="rail-track">
+    {%- for product in chosen.products limit: section.settings.limit -%}{% render 'card', product: product, static: true %}{%- else -%}<p>Choose a published collection in the theme editor.</p>{%- endfor -%}
+    <a class="rail-end" href="{{ routes.all_products_collection_url }}"><b class="h-md">The whole<br>pantry</b><span class="link">See everything {% render 'icon', name: 'arrow' %}</span></a>
+  </div>
+  <div class="rail-progress" aria-hidden="true"><i></i></div>
+</div></section>
+{%- else -%}
+<section class="sec"><div class="wrap">
+  <div class="sec-head" data-reveal><div><h2 class="h-lg">{{ section.settings.heading | escape }}</h2></div><a class="link" href="{{ chosen.url | default: routes.all_products_collection_url }}">{{ section.settings.link_label | escape }} {% render 'icon', name: 'arrow' %}</a></div>
+  <div class="grid">{%- for product in chosen.products limit: section.settings.limit -%}{% render 'card', product: product %}{%- else -%}<p>Choose a published collection in the theme editor.</p>{%- endfor -%}</div>
+</div></section>
+{%- endif -%}
+{% schema %}{"name":"Featured products","settings":[{"type":"text","id":"heading","label":"Heading","default":"The ones that go first."},{"type":"collection","id":"collection","label":"Collection"},{"type":"select","id":"layout","label":"Layout","options":[{"value":"rail","label":"Horizontal rail"},{"value":"grid","label":"Grid"}],"default":"rail"},{"type":"range","id":"limit","label":"Products","min":4,"max":12,"step":1,"default":8},{"type":"text","id":"link_label","label":"Link label","default":"View all"}],"presets":[{"name":"Featured products"}]}{% endschema %}

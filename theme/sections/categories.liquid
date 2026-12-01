@@ -1,0 +1,53 @@
+{%- liquid
+  assign handles = 'makhana,namkeen,millet,bars,trail,sweets,breakfast,gifts' | split: ','
+  assign labels = 'Roasted Makhana,Healthy Namkeen,Millet Snacks,Bars,Nuts & Trail Mix,Indian Sweets,Breakfast,Gift Hampers' | split: ','
+  assign count = section.blocks.size
+  if count == 0
+    assign count = handles.size
+  endif
+-%}
+<section class="sec"><div class="wrap">
+  <div class="sec-head" data-reveal><div><h2 class="h-lg">{{ section.settings.heading | escape }}</h2></div></div>
+  <div class="cindex" data-cindex>
+    <div class="cindex-list">
+      {%- for i in (1..count) -%}
+        {%- liquid
+          assign index = i | minus: 1
+          if section.blocks.size > 0
+            assign block = section.blocks[index]
+            assign c = block.settings.collection
+            assign h = c.handle
+            assign label = block.settings.title | default: c.title
+          else
+            assign h = handles[index]
+            assign c = collections[h]
+            assign label = c.title | default: labels[index]
+          endif
+        -%}
+        <a href="{{ c.url | default: routes.all_products_collection_url }}" data-i="{{ index }}" {% if section.blocks.size > 0 %}{{ block.shopify_attributes }}{% endif %}>
+          {%- capture img -%}{%- if section.blocks.size > 0 and block.settings.image != blank -%}{{ block.settings.image | image_url: width: 1000 }}{%- elsif c.image != blank -%}{{ c.image | image_url: width: 1000 }}{%- else -%}{{ 'cat-' | append: h | append: '.webp' | asset_url }}{%- endif -%}{%- endcapture -%}
+          <img src="{{ img }}" alt="" loading="lazy" width="1500" height="1150">
+          <span class="n">{% if i < 10 %}0{% endif %}{{ i }}</span><b>{{ label | escape }}</b>
+          <em><span class="deva">{% render 'shelf', handle: h, field: 'hindi' %}</span>{% if c.products_count > 0 %}{{ c.products_count }} products{% endif %}</em>
+        </a>
+      {%- endfor -%}
+    </div>
+    <div class="cindex-view" aria-hidden="true">
+      {%- for i in (1..count) -%}
+        {%- liquid
+          assign index = i | minus: 1
+          if section.blocks.size > 0
+            assign block = section.blocks[index]
+            assign c = block.settings.collection
+            assign h = c.handle
+          else
+            assign h = handles[index]
+            assign c = collections[h]
+          endif
+        -%}
+        <img class="{% if forloop.first %}is-on{% endif %}" src="{%- if section.blocks.size > 0 and block.settings.image != blank -%}{{ block.settings.image | image_url: width: 1000 }}{%- elsif c.image != blank -%}{{ c.image | image_url: width: 1000 }}{%- else -%}{{ 'cat-' | append: h | append: '.webp' | asset_url }}{%- endif -%}" alt="" loading="lazy" width="1500" height="1150">
+      {%- endfor -%}
+    </div>
+  </div>
+</div></section>
+{% schema %}{"name":"Shelf index","max_blocks":10,"settings":[{"type":"text","id":"heading","label":"Heading","default":"Eight shelves. Start anywhere."}],"blocks":[{"type":"category","name":"Collection","settings":[{"type":"collection","id":"collection","label":"Collection"},{"type":"text","id":"title","label":"Custom title"},{"type":"image_picker","id":"image","label":"Image"}]}],"presets":[{"name":"Shelf index"}]}{% endschema %}
