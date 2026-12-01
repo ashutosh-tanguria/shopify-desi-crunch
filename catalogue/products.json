@@ -1,0 +1,2565 @@
+{
+  "categories": [
+    {
+      "id": "makhana",
+      "title": "Roasted Makhana",
+      "tag": "Popped fox nuts, five ways",
+      "color": "#7E2F14",
+      "count": 5,
+      "hindi": "मखाना"
+    },
+    {
+      "id": "namkeen",
+      "title": "Healthy Namkeen",
+      "tag": "The chai-time classics",
+      "color": "#7A5209",
+      "count": 5,
+      "hindi": "नमकीन"
+    },
+    {
+      "id": "millet",
+      "title": "Millet Snacks",
+      "tag": "Old grains, new shapes",
+      "color": "#6A280B",
+      "count": 4,
+      "hindi": "मिलेट"
+    },
+    {
+      "id": "bars",
+      "title": "Energy & Protein Bars",
+      "tag": "One for the bag",
+      "color": "#4F3524",
+      "count": 4,
+      "hindi": "बार"
+    },
+    {
+      "id": "trail",
+      "title": "Nuts & Trail Mix",
+      "tag": "Nuts, seeds and fruit",
+      "color": "#1F3A2E",
+      "count": 4,
+      "hindi": "मेवा"
+    },
+    {
+      "id": "sweets",
+      "title": "Indian Sweets",
+      "tag": "Something for after",
+      "color": "#5E1620",
+      "count": 3,
+      "hindi": "मिठाई"
+    },
+    {
+      "id": "breakfast",
+      "title": "Breakfast Essentials",
+      "tag": "Slow mornings, good grains",
+      "color": "#3F5A68",
+      "count": 3,
+      "hindi": "नाश्ता"
+    },
+    {
+      "id": "gifts",
+      "title": "Gift Hampers",
+      "tag": "Boxes worth wrapping",
+      "color": "#3A0E16",
+      "count": 2,
+      "hindi": "तोहफ़ा"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "handle": "himalayan-salt-makhana",
+      "title": "Himalayan Salt Makhana",
+      "category": "makhana",
+      "categoryTitle": "Roasted Makhana",
+      "flavour": "Sea salt",
+      "ingredients": "Makhana, rice bran oil, Himalayan salt",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Fox nuts, a little oil and pink salt. The quietest pack in the pantry, and the one that empties first.",
+      "price": 129,
+      "mrp": 149,
+      "variants": [
+        {
+          "id": "himalayan-salt-makhana-single",
+          "title": "60 g",
+          "sku": "DC-001-01",
+          "price": 129,
+          "mrp": 149,
+          "stock": 36,
+          "grams": 60
+        },
+        {
+          "id": "himalayan-salt-makhana-double",
+          "title": "2 × 60 g",
+          "sku": "DC-001-02",
+          "price": 239,
+          "mrp": 298,
+          "stock": 16,
+          "grams": 120
+        }
+      ],
+      "weight": 60,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 419,
+          "Protein (g)": 9,
+          "Carbohydrates (g)": 56,
+          "Fat (g)": 15,
+          "Sugars (g)": 6,
+          "Sodium (mg)": 187
+        },
+        "perServing30g": {
+          "Energy (kcal)": 125.7,
+          "Protein (g)": 2.7,
+          "Carbohydrates (g)": 16.8,
+          "Fat (g)": 4.5,
+          "Sugars (g)": 1.8,
+          "Sodium (mg)": 56.1
+        }
+      },
+      "image": "himalayan-salt-makhana.webp",
+      "pack": "himalayan-salt-makhana.webp",
+      "color": "#E9B8A6",
+      "bestseller": true,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Himalayan Salt Makhana | Desi Crunch",
+      "seoDescription": "Fox nuts, a little oil and pink salt. The quietest pack in the pantry, and the one that empties · Desi Crunch concept store.",
+      "related": [
+        "peri-peri-makhana",
+        "creamy-pepper-makhana",
+        "mint-masala-makhana",
+        "tandoori-tadka-makhana"
+      ],
+      "backdrop": "#B9806C",
+      "lines": [
+        "HIMALAYAN",
+        "SALT"
+      ],
+      "sub": "Roasted makhana",
+      "hindi": "मखाना",
+      "food": "himalayan-salt-makhana-food.webp",
+      "back": "himalayan-salt-makhana-back.webp"
+    },
+    {
+      "id": 2,
+      "handle": "peri-peri-makhana",
+      "title": "Peri Peri Makhana",
+      "category": "makhana",
+      "categoryTitle": "Roasted Makhana",
+      "flavour": "Hot & spicy",
+      "ingredients": "Makhana, rice bran oil, chilli, garlic",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Light, airy makhana under a red coat of chilli and garlic. The heat arrives a second after the crunch.",
+      "price": 149,
+      "mrp": 169,
+      "variants": [
+        {
+          "id": "peri-peri-makhana-single",
+          "title": "60 g",
+          "sku": "DC-002-01",
+          "price": 149,
+          "mrp": 169,
+          "stock": 37,
+          "grams": 60
+        },
+        {
+          "id": "peri-peri-makhana-double",
+          "title": "2 × 60 g",
+          "sku": "DC-002-02",
+          "price": 276,
+          "mrp": 338,
+          "stock": 17,
+          "grams": 120
+        }
+      ],
+      "weight": 60,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 428,
+          "Protein (g)": 10,
+          "Carbohydrates (g)": 57,
+          "Fat (g)": 16,
+          "Sugars (g)": 7,
+          "Sodium (mg)": 194
+        },
+        "perServing30g": {
+          "Energy (kcal)": 128.4,
+          "Protein (g)": 3.0,
+          "Carbohydrates (g)": 17.1,
+          "Fat (g)": 4.8,
+          "Sugars (g)": 2.1,
+          "Sodium (mg)": 58.2
+        }
+      },
+      "image": "peri-peri-makhana.webp",
+      "pack": "peri-peri-makhana.webp",
+      "color": "#B22A17",
+      "bestseller": true,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Peri Peri Makhana | Desi Crunch",
+      "seoDescription": "Light, airy makhana under a red coat of chilli and garlic. The heat arrives a second after the · Desi Crunch concept store.",
+      "related": [
+        "himalayan-salt-makhana",
+        "creamy-pepper-makhana",
+        "mint-masala-makhana",
+        "tandoori-tadka-makhana"
+      ],
+      "backdrop": "#5E160C",
+      "lines": [
+        "PERI",
+        "PERI"
+      ],
+      "sub": "Roasted makhana",
+      "hindi": "मखाना",
+      "food": "peri-peri-makhana-food.webp",
+      "back": "peri-peri-makhana-back.webp"
+    },
+    {
+      "id": 3,
+      "handle": "creamy-pepper-makhana",
+      "title": "Creamy Pepper Makhana",
+      "category": "makhana",
+      "categoryTitle": "Roasted Makhana",
+      "flavour": "Mild & creamy",
+      "ingredients": "Makhana, milk powder, black pepper",
+      "allergens": "milk",
+      "description": "Milky and mellow up front, with cracked black pepper waiting at the end of each bite.",
+      "price": 149,
+      "mrp": 169,
+      "variants": [
+        {
+          "id": "creamy-pepper-makhana-single",
+          "title": "60 g",
+          "sku": "DC-003-01",
+          "price": 149,
+          "mrp": 169,
+          "stock": 38,
+          "grams": 60
+        },
+        {
+          "id": "creamy-pepper-makhana-double",
+          "title": "2 × 60 g",
+          "sku": "DC-003-02",
+          "price": 276,
+          "mrp": 338,
+          "stock": 18,
+          "grams": 120
+        }
+      ],
+      "weight": 60,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 437,
+          "Protein (g)": 11,
+          "Carbohydrates (g)": 58,
+          "Fat (g)": 17,
+          "Sugars (g)": 8,
+          "Sodium (mg)": 201
+        },
+        "perServing30g": {
+          "Energy (kcal)": 131.1,
+          "Protein (g)": 3.3,
+          "Carbohydrates (g)": 17.4,
+          "Fat (g)": 5.1,
+          "Sugars (g)": 2.4,
+          "Sodium (mg)": 60.3
+        }
+      },
+      "image": "creamy-pepper-makhana.webp",
+      "pack": "creamy-pepper-makhana.webp",
+      "color": "#E8DFC6",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Creamy Pepper Makhana | Desi Crunch",
+      "seoDescription": "Milky and mellow up front, with cracked black pepper waiting at the end of each · Desi Crunch concept store.",
+      "related": [
+        "himalayan-salt-makhana",
+        "peri-peri-makhana",
+        "mint-masala-makhana",
+        "tandoori-tadka-makhana"
+      ],
+      "backdrop": "#8D7A58",
+      "lines": [
+        "CREAMY",
+        "PEPPER"
+      ],
+      "sub": "Roasted makhana",
+      "hindi": "मखाना",
+      "food": "creamy-pepper-makhana-food.webp",
+      "back": "creamy-pepper-makhana-back.webp"
+    },
+    {
+      "id": 4,
+      "handle": "mint-masala-makhana",
+      "title": "Mint Masala Makhana",
+      "category": "makhana",
+      "categoryTitle": "Roasted Makhana",
+      "flavour": "Tangy & fresh",
+      "ingredients": "Makhana, mint, amchur, rice bran oil",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Mint and amchur give this one a cool, sour lift, like green chutney in a dry, crunchy form.",
+      "price": 139,
+      "mrp": 159,
+      "variants": [
+        {
+          "id": "mint-masala-makhana-single",
+          "title": "60 g",
+          "sku": "DC-004-01",
+          "price": 139,
+          "mrp": 159,
+          "stock": 39,
+          "grams": 60
+        },
+        {
+          "id": "mint-masala-makhana-double",
+          "title": "2 × 60 g",
+          "sku": "DC-004-02",
+          "price": 257,
+          "mrp": 318,
+          "stock": 19,
+          "grams": 120
+        }
+      ],
+      "weight": 60,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 446,
+          "Protein (g)": 12,
+          "Carbohydrates (g)": 59,
+          "Fat (g)": 18,
+          "Sugars (g)": 9,
+          "Sodium (mg)": 208
+        },
+        "perServing30g": {
+          "Energy (kcal)": 133.8,
+          "Protein (g)": 3.6,
+          "Carbohydrates (g)": 17.7,
+          "Fat (g)": 5.4,
+          "Sugars (g)": 2.7,
+          "Sodium (mg)": 62.4
+        }
+      },
+      "image": "mint-masala-makhana.webp",
+      "pack": "mint-masala-makhana.webp",
+      "color": "#2C6A47",
+      "bestseller": false,
+      "new": true,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Mint Masala Makhana | Desi Crunch",
+      "seoDescription": "Mint and amchur give this one a cool, sour lift, like green chutney in a dry, crunchy · Desi Crunch concept store.",
+      "related": [
+        "himalayan-salt-makhana",
+        "peri-peri-makhana",
+        "creamy-pepper-makhana",
+        "tandoori-tadka-makhana"
+      ],
+      "backdrop": "#173B28",
+      "lines": [
+        "MINT",
+        "MASALA"
+      ],
+      "sub": "Roasted makhana",
+      "hindi": "पुदीना मखाना",
+      "food": "mint-masala-makhana-food.webp",
+      "back": "mint-masala-makhana-back.webp"
+    },
+    {
+      "id": 5,
+      "handle": "tandoori-tadka-makhana",
+      "title": "Tandoori Tadka Makhana",
+      "category": "makhana",
+      "categoryTitle": "Roasted Makhana",
+      "flavour": "Hot & spicy",
+      "ingredients": "Makhana, tandoori spice, rice bran oil",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Warm tandoori spice with deep colour and a smoky-style masala character. Made for evenings.",
+      "price": 149,
+      "mrp": 169,
+      "variants": [
+        {
+          "id": "tandoori-tadka-makhana-single",
+          "title": "60 g",
+          "sku": "DC-005-01",
+          "price": 149,
+          "mrp": 169,
+          "stock": 40,
+          "grams": 60
+        },
+        {
+          "id": "tandoori-tadka-makhana-double",
+          "title": "2 × 60 g",
+          "sku": "DC-005-02",
+          "price": 276,
+          "mrp": 338,
+          "stock": 20,
+          "grams": 120
+        }
+      ],
+      "weight": 60,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 455,
+          "Protein (g)": 13,
+          "Carbohydrates (g)": 60,
+          "Fat (g)": 19,
+          "Sugars (g)": 10,
+          "Sodium (mg)": 215
+        },
+        "perServing30g": {
+          "Energy (kcal)": 136.5,
+          "Protein (g)": 3.9,
+          "Carbohydrates (g)": 18.0,
+          "Fat (g)": 5.7,
+          "Sugars (g)": 3.0,
+          "Sodium (mg)": 64.5
+        }
+      },
+      "image": "tandoori-tadka-makhana.webp",
+      "pack": "tandoori-tadka-makhana.webp",
+      "color": "#C34C16",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Tandoori Tadka Makhana | Desi Crunch",
+      "seoDescription": "Warm tandoori spice with deep colour and a smoky-style masala character. Made for · Desi Crunch concept store.",
+      "related": [
+        "himalayan-salt-makhana",
+        "peri-peri-makhana",
+        "creamy-pepper-makhana",
+        "mint-masala-makhana"
+      ],
+      "backdrop": "#63220A",
+      "lines": [
+        "TANDOORI",
+        "TADKA"
+      ],
+      "sub": "Roasted makhana",
+      "hindi": "तंदूरी तड़का",
+      "food": "tandoori-tadka-makhana-food.webp",
+      "back": "tandoori-tadka-makhana-back.webp"
+    },
+    {
+      "id": 6,
+      "handle": "chana-jor-garam",
+      "title": "Chana Jor Garam",
+      "category": "namkeen",
+      "categoryTitle": "Healthy Namkeen",
+      "flavour": "Hot & spicy",
+      "ingredients": "Flattened chickpeas, cumin, chilli, salt",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Flattened chickpeas with cumin, chilli and salt. The platform-side classic. Squeeze a little lime over it.",
+      "price": 79,
+      "mrp": 99,
+      "variants": [
+        {
+          "id": "chana-jor-garam-single",
+          "title": "100 g",
+          "sku": "DC-006-01",
+          "price": 79,
+          "mrp": 99,
+          "stock": 41,
+          "grams": 100
+        },
+        {
+          "id": "chana-jor-garam-double",
+          "title": "2 × 100 g",
+          "sku": "DC-006-02",
+          "price": 146,
+          "mrp": 198,
+          "stock": 21,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 464,
+          "Protein (g)": 14,
+          "Carbohydrates (g)": 61,
+          "Fat (g)": 20,
+          "Sugars (g)": 11,
+          "Sodium (mg)": 222
+        },
+        "perServing30g": {
+          "Energy (kcal)": 139.2,
+          "Protein (g)": 4.2,
+          "Carbohydrates (g)": 18.3,
+          "Fat (g)": 6.0,
+          "Sugars (g)": 3.3,
+          "Sodium (mg)": 66.6
+        }
+      },
+      "image": "chana-jor-garam.webp",
+      "pack": "chana-jor-garam.webp",
+      "color": "#E3A21C",
+      "bestseller": true,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Chana Jor Garam | Desi Crunch",
+      "seoDescription": "Flattened chickpeas with cumin, chilli and salt. The platform-side classic. Squeeze a little lime over · Desi Crunch concept store.",
+      "related": [
+        "bombay-chivda",
+        "moong-dal-crunch",
+        "masala-methi-mix",
+        "khatta-meetha"
+      ],
+      "backdrop": "#6E4308",
+      "lines": [
+        "CHANA",
+        "JOR",
+        "GARAM"
+      ],
+      "sub": "Spiced flattened chickpeas",
+      "hindi": "चना जोर गरम",
+      "food": "chana-jor-garam-food.webp",
+      "back": "chana-jor-garam-back.webp"
+    },
+    {
+      "id": 7,
+      "handle": "bombay-chivda",
+      "title": "Bombay Chivda",
+      "category": "namkeen",
+      "categoryTitle": "Healthy Namkeen",
+      "flavour": "Tangy & fresh",
+      "ingredients": "Poha, peanuts, curry leaves, spices",
+      "allergens": "peanut",
+      "description": "Thin poha, peanuts and curry leaves in a jumble where no two handfuls taste quite the same.",
+      "price": 99,
+      "mrp": 119,
+      "variants": [
+        {
+          "id": "bombay-chivda-single",
+          "title": "100 g",
+          "sku": "DC-007-01",
+          "price": 99,
+          "mrp": 119,
+          "stock": 42,
+          "grams": 100
+        },
+        {
+          "id": "bombay-chivda-double",
+          "title": "2 × 100 g",
+          "sku": "DC-007-02",
+          "price": 183,
+          "mrp": 238,
+          "stock": 22,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 473,
+          "Protein (g)": 15,
+          "Carbohydrates (g)": 62,
+          "Fat (g)": 14,
+          "Sugars (g)": 12,
+          "Sodium (mg)": 229
+        },
+        "perServing30g": {
+          "Energy (kcal)": 141.9,
+          "Protein (g)": 4.5,
+          "Carbohydrates (g)": 18.6,
+          "Fat (g)": 4.2,
+          "Sugars (g)": 3.6,
+          "Sodium (mg)": 68.7
+        }
+      },
+      "image": "bombay-chivda.webp",
+      "pack": "bombay-chivda.webp",
+      "color": "#1D5B63",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Bombay Chivda | Desi Crunch",
+      "seoDescription": "Thin poha, peanuts and curry leaves in a jumble where no two handfuls taste quite the · Desi Crunch concept store.",
+      "related": [
+        "chana-jor-garam",
+        "moong-dal-crunch",
+        "masala-methi-mix",
+        "khatta-meetha"
+      ],
+      "backdrop": "#0E2F35",
+      "lines": [
+        "BOMBAY",
+        "CHIVDA"
+      ],
+      "sub": "Poha and peanut mix",
+      "hindi": "चिवड़ा",
+      "food": "bombay-chivda-food.webp",
+      "back": "bombay-chivda-back.webp"
+    },
+    {
+      "id": 8,
+      "handle": "moong-dal-crunch",
+      "title": "Moong Dal Crunch",
+      "category": "namkeen",
+      "categoryTitle": "Healthy Namkeen",
+      "flavour": "Sea salt",
+      "ingredients": "Moong dal, rice bran oil, salt",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Small golden lentils and salt. Simple, snappy and very hard to eat one spoon at a time.",
+      "price": 89,
+      "mrp": 109,
+      "variants": [
+        {
+          "id": "moong-dal-crunch-single",
+          "title": "100 g",
+          "sku": "DC-008-01",
+          "price": 89,
+          "mrp": 109,
+          "stock": 43,
+          "grams": 100
+        },
+        {
+          "id": "moong-dal-crunch-double",
+          "title": "2 × 100 g",
+          "sku": "DC-008-02",
+          "price": 165,
+          "mrp": 218,
+          "stock": 23,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 482,
+          "Protein (g)": 8,
+          "Carbohydrates (g)": 55,
+          "Fat (g)": 15,
+          "Sugars (g)": 13,
+          "Sodium (mg)": 236
+        },
+        "perServing30g": {
+          "Energy (kcal)": 144.6,
+          "Protein (g)": 2.4,
+          "Carbohydrates (g)": 16.5,
+          "Fat (g)": 4.5,
+          "Sugars (g)": 3.9,
+          "Sodium (mg)": 70.8
+        }
+      },
+      "image": "moong-dal-crunch.webp",
+      "pack": "moong-dal-crunch.webp",
+      "color": "#CDB534",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Moong Dal Crunch | Desi Crunch",
+      "seoDescription": "Small golden lentils and salt. Simple, snappy and very hard to eat one spoon at a · Desi Crunch concept store.",
+      "related": [
+        "chana-jor-garam",
+        "bombay-chivda",
+        "masala-methi-mix",
+        "khatta-meetha"
+      ],
+      "backdrop": "#5F5412",
+      "lines": [
+        "MOONG",
+        "DAL"
+      ],
+      "sub": "Crunchy salted lentils",
+      "hindi": "मूंग दाल",
+      "food": "moong-dal-crunch-food.webp",
+      "back": "moong-dal-crunch-back.webp"
+    },
+    {
+      "id": 9,
+      "handle": "masala-methi-mix",
+      "title": "Masala Methi Mix",
+      "category": "namkeen",
+      "categoryTitle": "Healthy Namkeen",
+      "flavour": "Hot & spicy",
+      "ingredients": "Gram flour, methi, peanuts, spices",
+      "allergens": "peanut",
+      "description": "Gram flour strands, methi and peanuts. Savoury, with the gentle bitterness that fenugreek lovers look for.",
+      "price": 99,
+      "mrp": 119,
+      "variants": [
+        {
+          "id": "masala-methi-mix-single",
+          "title": "100 g",
+          "sku": "DC-009-01",
+          "price": 99,
+          "mrp": 119,
+          "stock": 44,
+          "grams": 100
+        },
+        {
+          "id": "masala-methi-mix-double",
+          "title": "2 × 100 g",
+          "sku": "DC-009-02",
+          "price": 183,
+          "mrp": 238,
+          "stock": 24,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 410,
+          "Protein (g)": 9,
+          "Carbohydrates (g)": 56,
+          "Fat (g)": 16,
+          "Sugars (g)": 5,
+          "Sodium (mg)": 243
+        },
+        "perServing30g": {
+          "Energy (kcal)": 123.0,
+          "Protein (g)": 2.7,
+          "Carbohydrates (g)": 16.8,
+          "Fat (g)": 4.8,
+          "Sugars (g)": 1.5,
+          "Sodium (mg)": 72.9
+        }
+      },
+      "image": "masala-methi-mix.webp",
+      "pack": "masala-methi-mix.webp",
+      "color": "#52611F",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Masala Methi Mix | Desi Crunch",
+      "seoDescription": "Gram flour strands, methi and peanuts. Savoury, with the gentle bitterness that fenugreek lovers look · Desi Crunch concept store.",
+      "related": [
+        "chana-jor-garam",
+        "bombay-chivda",
+        "moong-dal-crunch",
+        "khatta-meetha"
+      ],
+      "backdrop": "#272F0C",
+      "lines": [
+        "MASALA",
+        "METHI"
+      ],
+      "sub": "Fenugreek namkeen mix",
+      "hindi": "मसाला मेथी",
+      "food": "masala-methi-mix-food.webp",
+      "back": "masala-methi-mix-back.webp"
+    },
+    {
+      "id": 10,
+      "handle": "khatta-meetha",
+      "title": "Khatta Meetha",
+      "category": "namkeen",
+      "categoryTitle": "Healthy Namkeen",
+      "flavour": "Sweet & tangy",
+      "ingredients": "Poha, sev, sugar, peanuts, amchur",
+      "allergens": "peanut",
+      "description": "Sweet, then sour, then sweet again. Poha, sev, peanuts and amchur in one restless mix.",
+      "price": 99,
+      "mrp": 119,
+      "variants": [
+        {
+          "id": "khatta-meetha-single",
+          "title": "100 g",
+          "sku": "DC-010-01",
+          "price": 99,
+          "mrp": 119,
+          "stock": 45,
+          "grams": 100
+        },
+        {
+          "id": "khatta-meetha-double",
+          "title": "2 × 100 g",
+          "sku": "DC-010-02",
+          "price": 183,
+          "mrp": 238,
+          "stock": 25,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 419,
+          "Protein (g)": 10,
+          "Carbohydrates (g)": 57,
+          "Fat (g)": 17,
+          "Sugars (g)": 6,
+          "Sodium (mg)": 250
+        },
+        "perServing30g": {
+          "Energy (kcal)": 125.7,
+          "Protein (g)": 3.0,
+          "Carbohydrates (g)": 17.1,
+          "Fat (g)": 5.1,
+          "Sugars (g)": 1.8,
+          "Sodium (mg)": 75.0
+        }
+      },
+      "image": "khatta-meetha.webp",
+      "pack": "khatta-meetha.webp",
+      "color": "#8C2C4A",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Khatta Meetha | Desi Crunch",
+      "seoDescription": "Sweet, then sour, then sweet again. Poha, sev, peanuts and amchur in one restless · Desi Crunch concept store.",
+      "related": [
+        "chana-jor-garam",
+        "bombay-chivda",
+        "moong-dal-crunch",
+        "masala-methi-mix"
+      ],
+      "backdrop": "#451323",
+      "lines": [
+        "KHATTA",
+        "MEETHA"
+      ],
+      "sub": "Sweet and sour namkeen",
+      "hindi": "खट्टा मीठा",
+      "food": "khatta-meetha-food.webp",
+      "back": "khatta-meetha-back.webp"
+    },
+    {
+      "id": 11,
+      "handle": "jowar-masala-puffs",
+      "title": "Jowar Masala Puffs",
+      "category": "millet",
+      "categoryTitle": "Millet Snacks",
+      "flavour": "Hot & spicy",
+      "ingredients": "Jowar, rice flour, chilli, spices",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Curled jowar and rice puffs dusted with chilli and spice. Big on air, loud on crunch.",
+      "price": 99,
+      "mrp": 119,
+      "variants": [
+        {
+          "id": "jowar-masala-puffs-single",
+          "title": "100 g",
+          "sku": "DC-011-01",
+          "price": 99,
+          "mrp": 119,
+          "stock": 46,
+          "grams": 100
+        },
+        {
+          "id": "jowar-masala-puffs-double",
+          "title": "2 × 100 g",
+          "sku": "DC-011-02",
+          "price": 183,
+          "mrp": 238,
+          "stock": 26,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 428,
+          "Protein (g)": 11,
+          "Carbohydrates (g)": 58,
+          "Fat (g)": 18,
+          "Sugars (g)": 7,
+          "Sodium (mg)": 257
+        },
+        "perServing30g": {
+          "Energy (kcal)": 128.4,
+          "Protein (g)": 3.3,
+          "Carbohydrates (g)": 17.4,
+          "Fat (g)": 5.4,
+          "Sugars (g)": 2.1,
+          "Sodium (mg)": 77.1
+        }
+      },
+      "image": "jowar-masala-puffs.webp",
+      "pack": "jowar-masala-puffs.webp",
+      "color": "#E0602A",
+      "bestseller": true,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Jowar Masala Puffs | Desi Crunch",
+      "seoDescription": "Curled jowar and rice puffs dusted with chilli and spice. Big on air, loud on · Desi Crunch concept store.",
+      "related": [
+        "ragi-chilli-chips",
+        "bajra-jeera-bites",
+        "millet-chaat-crisps"
+      ],
+      "backdrop": "#6D290D",
+      "lines": [
+        "JOWAR",
+        "PUFFS"
+      ],
+      "sub": "Masala millet puffs",
+      "hindi": "ज्वार",
+      "food": "jowar-masala-puffs-food.webp",
+      "back": "jowar-masala-puffs-back.webp"
+    },
+    {
+      "id": 12,
+      "handle": "ragi-chilli-chips",
+      "title": "Ragi Chilli Chips",
+      "category": "millet",
+      "categoryTitle": "Millet Snacks",
+      "flavour": "Hot & spicy",
+      "ingredients": "Ragi, rice flour, chilli, salt",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Deep, earthy ragi pressed into crisp triangles and finished with chilli.",
+      "price": 99,
+      "mrp": 119,
+      "variants": [
+        {
+          "id": "ragi-chilli-chips-single",
+          "title": "100 g",
+          "sku": "DC-012-01",
+          "price": 99,
+          "mrp": 119,
+          "stock": 47,
+          "grams": 100
+        },
+        {
+          "id": "ragi-chilli-chips-double",
+          "title": "2 × 100 g",
+          "sku": "DC-012-02",
+          "price": 183,
+          "mrp": 238,
+          "stock": 27,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 437,
+          "Protein (g)": 12,
+          "Carbohydrates (g)": 59,
+          "Fat (g)": 19,
+          "Sugars (g)": 8,
+          "Sodium (mg)": 264
+        },
+        "perServing30g": {
+          "Energy (kcal)": 131.1,
+          "Protein (g)": 3.6,
+          "Carbohydrates (g)": 17.7,
+          "Fat (g)": 5.7,
+          "Sugars (g)": 2.4,
+          "Sodium (mg)": 79.2
+        }
+      },
+      "image": "ragi-chilli-chips.webp",
+      "pack": "ragi-chilli-chips.webp",
+      "color": "#6C2032",
+      "bestseller": false,
+      "new": true,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Ragi Chilli Chips | Desi Crunch",
+      "seoDescription": "Deep, earthy ragi pressed into crisp triangles and finished with · Desi Crunch concept store.",
+      "related": [
+        "jowar-masala-puffs",
+        "bajra-jeera-bites",
+        "millet-chaat-crisps"
+      ],
+      "backdrop": "#340D17",
+      "lines": [
+        "RAGI",
+        "CHILLI"
+      ],
+      "sub": "Millet chips",
+      "hindi": "रागी",
+      "food": "ragi-chilli-chips-food.webp",
+      "back": "ragi-chilli-chips-back.webp"
+    },
+    {
+      "id": 13,
+      "handle": "bajra-jeera-bites",
+      "title": "Bajra Jeera Bites",
+      "category": "millet",
+      "categoryTitle": "Millet Snacks",
+      "flavour": "Sea salt",
+      "ingredients": "Bajra, cumin, rice bran oil",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Round bajra bites with whole cumin. Nutty, toasty and built for a cup of chai.",
+      "price": 89,
+      "mrp": 109,
+      "variants": [
+        {
+          "id": "bajra-jeera-bites-single",
+          "title": "100 g",
+          "sku": "DC-013-01",
+          "price": 89,
+          "mrp": 109,
+          "stock": 48,
+          "grams": 100
+        },
+        {
+          "id": "bajra-jeera-bites-double",
+          "title": "2 × 100 g",
+          "sku": "DC-013-02",
+          "price": 165,
+          "mrp": 218,
+          "stock": 28,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 446,
+          "Protein (g)": 13,
+          "Carbohydrates (g)": 60,
+          "Fat (g)": 20,
+          "Sugars (g)": 9,
+          "Sodium (mg)": 271
+        },
+        "perServing30g": {
+          "Energy (kcal)": 133.8,
+          "Protein (g)": 3.9,
+          "Carbohydrates (g)": 18.0,
+          "Fat (g)": 6.0,
+          "Sugars (g)": 2.7,
+          "Sodium (mg)": 81.3
+        }
+      },
+      "image": "bajra-jeera-bites.webp",
+      "pack": "bajra-jeera-bites.webp",
+      "color": "#7B856D",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Bajra Jeera Bites | Desi Crunch",
+      "seoDescription": "Round bajra bites with whole cumin. Nutty, toasty and built for a cup of · Desi Crunch concept store.",
+      "related": [
+        "jowar-masala-puffs",
+        "ragi-chilli-chips",
+        "millet-chaat-crisps"
+      ],
+      "backdrop": "#3B4232",
+      "lines": [
+        "BAJRA",
+        "JEERA"
+      ],
+      "sub": "Millet bites",
+      "hindi": "बाजरा जीरा",
+      "food": "bajra-jeera-bites-food.webp",
+      "back": "bajra-jeera-bites-back.webp"
+    },
+    {
+      "id": 14,
+      "handle": "millet-chaat-crisps",
+      "title": "Millet Chaat Crisps",
+      "category": "millet",
+      "categoryTitle": "Millet Snacks",
+      "flavour": "Tangy & fresh",
+      "ingredients": "Mixed millets, amchur, cumin",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "Mixed millet crisps with amchur and cumin for a chaat-stall tang without the plate.",
+      "price": 109,
+      "mrp": 129,
+      "variants": [
+        {
+          "id": "millet-chaat-crisps-single",
+          "title": "100 g",
+          "sku": "DC-014-01",
+          "price": 109,
+          "mrp": 129,
+          "stock": 49,
+          "grams": 100
+        },
+        {
+          "id": "millet-chaat-crisps-double",
+          "title": "2 × 100 g",
+          "sku": "DC-014-02",
+          "price": 202,
+          "mrp": 258,
+          "stock": 29,
+          "grams": 200
+        }
+      ],
+      "weight": 100,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 455,
+          "Protein (g)": 14,
+          "Carbohydrates (g)": 61,
+          "Fat (g)": 14,
+          "Sugars (g)": 10,
+          "Sodium (mg)": 278
+        },
+        "perServing30g": {
+          "Energy (kcal)": 136.5,
+          "Protein (g)": 4.2,
+          "Carbohydrates (g)": 18.3,
+          "Fat (g)": 4.2,
+          "Sugars (g)": 3.0,
+          "Sodium (mg)": 83.4
+        }
+      },
+      "image": "millet-chaat-crisps.webp",
+      "pack": "millet-chaat-crisps.webp",
+      "color": "#57397A",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Millet Chaat Crisps | Desi Crunch",
+      "seoDescription": "Mixed millet crisps with amchur and cumin for a chaat-stall tang without the · Desi Crunch concept store.",
+      "related": [
+        "jowar-masala-puffs",
+        "ragi-chilli-chips",
+        "bajra-jeera-bites"
+      ],
+      "backdrop": "#2A1A3D",
+      "lines": [
+        "MILLET",
+        "CHAAT"
+      ],
+      "sub": "Tangy millet crisps",
+      "hindi": "चाट",
+      "food": "millet-chaat-crisps-food.webp",
+      "back": "millet-chaat-crisps-back.webp"
+    },
+    {
+      "id": 15,
+      "handle": "choco-almond-bar",
+      "title": "Choco Almond Bar",
+      "category": "bars",
+      "categoryTitle": "Energy & Protein Bars",
+      "flavour": "Chocolate",
+      "ingredients": "Dates, almonds, cocoa, oats, whey",
+      "allergens": "almond, whey, oat",
+      "description": "Dates, oats, almonds and cocoa, with whey. A dense, chocolate-forward bar for the bag.",
+      "price": 89,
+      "mrp": 109,
+      "variants": [
+        {
+          "id": "choco-almond-bar-single",
+          "title": "40 g",
+          "sku": "DC-015-01",
+          "price": 89,
+          "mrp": 109,
+          "stock": 50,
+          "grams": 40
+        },
+        {
+          "id": "choco-almond-bar-double",
+          "title": "2 × 40 g",
+          "sku": "DC-015-02",
+          "price": 165,
+          "mrp": 218,
+          "stock": 30,
+          "grams": 80
+        }
+      ],
+      "weight": 40,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 464,
+          "Protein (g)": 15,
+          "Carbohydrates (g)": 62,
+          "Fat (g)": 15,
+          "Sugars (g)": 11,
+          "Sodium (mg)": 285
+        },
+        "perServing30g": {
+          "Energy (kcal)": 139.2,
+          "Protein (g)": 4.5,
+          "Carbohydrates (g)": 18.6,
+          "Fat (g)": 4.5,
+          "Sugars (g)": 3.3,
+          "Sodium (mg)": 85.5
+        }
+      },
+      "image": "choco-almond-bar.webp",
+      "pack": "choco-almond-bar.webp",
+      "color": "#3A2219",
+      "bestseller": true,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Choco Almond Bar | Desi Crunch",
+      "seoDescription": "Dates, oats, almonds and cocoa, with whey. A dense, chocolate-forward bar for the · Desi Crunch concept store.",
+      "related": [
+        "peanut-jaggery-bar",
+        "coconut-cacao-bar",
+        "coffee-cashew-bar"
+      ],
+      "backdrop": "#8A5A38",
+      "lines": [
+        "CHOCO",
+        "ALMOND"
+      ],
+      "sub": "Date and oat bar",
+      "hindi": "चॉको बादाम",
+      "food": "choco-almond-bar-food.webp",
+      "back": "choco-almond-bar-back.webp"
+    },
+    {
+      "id": 16,
+      "handle": "peanut-jaggery-bar",
+      "title": "Peanut Jaggery Bar",
+      "category": "bars",
+      "categoryTitle": "Energy & Protein Bars",
+      "flavour": "Sweet & tangy",
+      "ingredients": "Peanuts, jaggery, oats",
+      "allergens": "peanut, oat",
+      "description": "The comfort of chikki in an oat bar: roasted-style peanut flavour held together with jaggery.",
+      "price": 69,
+      "mrp": 89,
+      "variants": [
+        {
+          "id": "peanut-jaggery-bar-single",
+          "title": "40 g",
+          "sku": "DC-016-01",
+          "price": 69,
+          "mrp": 89,
+          "stock": 51,
+          "grams": 40
+        },
+        {
+          "id": "peanut-jaggery-bar-double",
+          "title": "2 × 40 g",
+          "sku": "DC-016-02",
+          "price": 128,
+          "mrp": 178,
+          "stock": 31,
+          "grams": 80
+        }
+      ],
+      "weight": 40,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 473,
+          "Protein (g)": 8,
+          "Carbohydrates (g)": 55,
+          "Fat (g)": 16,
+          "Sugars (g)": 12,
+          "Sodium (mg)": 292
+        },
+        "perServing30g": {
+          "Energy (kcal)": 141.9,
+          "Protein (g)": 2.4,
+          "Carbohydrates (g)": 16.5,
+          "Fat (g)": 4.8,
+          "Sugars (g)": 3.6,
+          "Sodium (mg)": 87.6
+        }
+      },
+      "image": "peanut-jaggery-bar.webp",
+      "pack": "peanut-jaggery-bar.webp",
+      "color": "#B87419",
+      "bestseller": false,
+      "new": true,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Peanut Jaggery Bar | Desi Crunch",
+      "seoDescription": "The comfort of chikki in an oat bar: roasted-style peanut flavour held together with · Desi Crunch concept store.",
+      "related": [
+        "choco-almond-bar",
+        "coconut-cacao-bar",
+        "coffee-cashew-bar"
+      ],
+      "backdrop": "#5B3607",
+      "lines": [
+        "PEANUT",
+        "JAGGERY"
+      ],
+      "sub": "Peanut and oat bar",
+      "hindi": "गुड़ मूंगफली",
+      "food": "peanut-jaggery-bar-food.webp",
+      "back": "peanut-jaggery-bar-back.webp"
+    },
+    {
+      "id": 17,
+      "handle": "coconut-cacao-bar",
+      "title": "Coconut Cacao Bar",
+      "category": "bars",
+      "categoryTitle": "Energy & Protein Bars",
+      "flavour": "Chocolate",
+      "ingredients": "Coconut, dates, cocoa, oats",
+      "allergens": "oat",
+      "description": "Coconut and cocoa over dates and oats. Chewy first, then a soft cacao finish.",
+      "price": 79,
+      "mrp": 99,
+      "variants": [
+        {
+          "id": "coconut-cacao-bar-single",
+          "title": "40 g",
+          "sku": "DC-017-01",
+          "price": 79,
+          "mrp": 99,
+          "stock": 0,
+          "grams": 40
+        },
+        {
+          "id": "coconut-cacao-bar-double",
+          "title": "2 × 40 g",
+          "sku": "DC-017-02",
+          "price": 146,
+          "mrp": 198,
+          "stock": 32,
+          "grams": 80
+        }
+      ],
+      "weight": 40,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 482,
+          "Protein (g)": 9,
+          "Carbohydrates (g)": 56,
+          "Fat (g)": 17,
+          "Sugars (g)": 13,
+          "Sodium (mg)": 299
+        },
+        "perServing30g": {
+          "Energy (kcal)": 144.6,
+          "Protein (g)": 2.7,
+          "Carbohydrates (g)": 16.8,
+          "Fat (g)": 5.1,
+          "Sugars (g)": 3.9,
+          "Sodium (mg)": 89.7
+        }
+      },
+      "image": "coconut-cacao-bar.webp",
+      "pack": "coconut-cacao-bar.webp",
+      "color": "#DCCFBB",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Coconut Cacao Bar | Desi Crunch",
+      "seoDescription": "Coconut and cocoa over dates and oats. Chewy first, then a soft cacao · Desi Crunch concept store.",
+      "related": [
+        "choco-almond-bar",
+        "peanut-jaggery-bar",
+        "coffee-cashew-bar"
+      ],
+      "backdrop": "#7E6A52",
+      "lines": [
+        "COCONUT",
+        "CACAO"
+      ],
+      "sub": "Date and oat bar",
+      "hindi": "नारियल",
+      "food": "coconut-cacao-bar-food.webp",
+      "back": "coconut-cacao-bar-back.webp"
+    },
+    {
+      "id": 18,
+      "handle": "coffee-cashew-bar",
+      "title": "Coffee Cashew Bar",
+      "category": "bars",
+      "categoryTitle": "Energy & Protein Bars",
+      "flavour": "Mild & creamy",
+      "ingredients": "Cashews, dates, coffee, oats, whey",
+      "allergens": "cashew, whey, oat",
+      "description": "Coffee, cashews, dates and oats, with whey. For the stretch between lunch and the next meeting.",
+      "price": 99,
+      "mrp": 119,
+      "variants": [
+        {
+          "id": "coffee-cashew-bar-single",
+          "title": "40 g",
+          "sku": "DC-018-01",
+          "price": 99,
+          "mrp": 119,
+          "stock": 53,
+          "grams": 40
+        },
+        {
+          "id": "coffee-cashew-bar-double",
+          "title": "2 × 40 g",
+          "sku": "DC-018-02",
+          "price": 183,
+          "mrp": 238,
+          "stock": 33,
+          "grams": 80
+        }
+      ],
+      "weight": 40,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 410,
+          "Protein (g)": 10,
+          "Carbohydrates (g)": 57,
+          "Fat (g)": 18,
+          "Sugars (g)": 5,
+          "Sodium (mg)": 306
+        },
+        "perServing30g": {
+          "Energy (kcal)": 123.0,
+          "Protein (g)": 3.0,
+          "Carbohydrates (g)": 17.1,
+          "Fat (g)": 5.4,
+          "Sugars (g)": 1.5,
+          "Sodium (mg)": 91.8
+        }
+      },
+      "image": "coffee-cashew-bar.webp",
+      "pack": "coffee-cashew-bar.webp",
+      "color": "#6A4934",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Coffee Cashew Bar | Desi Crunch",
+      "seoDescription": "Coffee, cashews, dates and oats, with whey. For the stretch between lunch and the next · Desi Crunch concept store.",
+      "related": [
+        "choco-almond-bar",
+        "peanut-jaggery-bar",
+        "coconut-cacao-bar"
+      ],
+      "backdrop": "#2F1F14",
+      "lines": [
+        "COFFEE",
+        "CASHEW"
+      ],
+      "sub": "Date and oat bar",
+      "hindi": "कॉफ़ी काजू",
+      "food": "coffee-cashew-bar-food.webp",
+      "back": "coffee-cashew-bar-back.webp"
+    },
+    {
+      "id": 19,
+      "handle": "masala-cashews",
+      "title": "Masala Cashews",
+      "category": "trail",
+      "categoryTitle": "Nuts & Trail Mix",
+      "flavour": "Hot & spicy",
+      "ingredients": "Cashews, chilli, paprika, salt",
+      "allergens": "cashew",
+      "description": "Whole cashews in chilli and paprika. Set out a small bowl, then set out a second one.",
+      "price": 249,
+      "mrp": 269,
+      "variants": [
+        {
+          "id": "masala-cashews-single",
+          "title": "150 g",
+          "sku": "DC-019-01",
+          "price": 249,
+          "mrp": 269,
+          "stock": 54,
+          "grams": 150
+        },
+        {
+          "id": "masala-cashews-double",
+          "title": "2 × 150 g",
+          "sku": "DC-019-02",
+          "price": 461,
+          "mrp": 538,
+          "stock": 34,
+          "grams": 300
+        }
+      ],
+      "weight": 150,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 419,
+          "Protein (g)": 11,
+          "Carbohydrates (g)": 58,
+          "Fat (g)": 19,
+          "Sugars (g)": 6,
+          "Sodium (mg)": 313
+        },
+        "perServing30g": {
+          "Energy (kcal)": 125.7,
+          "Protein (g)": 3.3,
+          "Carbohydrates (g)": 17.4,
+          "Fat (g)": 5.7,
+          "Sugars (g)": 1.8,
+          "Sodium (mg)": 93.9
+        }
+      },
+      "image": "masala-cashews.webp",
+      "pack": "masala-cashews.webp",
+      "color": "#93271A",
+      "bestseller": true,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Masala Cashews | Desi Crunch",
+      "seoDescription": "Whole cashews in chilli and paprika. Set out a small bowl, then set out a second · Desi Crunch concept store.",
+      "related": [
+        "nutty-delight-trail-mix",
+        "salted-almonds",
+        "cranberry-seed-mix"
+      ],
+      "backdrop": "#48100A",
+      "lines": [
+        "MASALA",
+        "CASHEWS"
+      ],
+      "sub": "Spiced whole cashews",
+      "hindi": "मसाला काजू",
+      "food": "masala-cashews-food.webp",
+      "back": "masala-cashews-back.webp"
+    },
+    {
+      "id": 20,
+      "handle": "nutty-delight-trail-mix",
+      "title": "Nutty Delight Trail Mix",
+      "category": "trail",
+      "categoryTitle": "Nuts & Trail Mix",
+      "flavour": "Sweet & tangy",
+      "ingredients": "Almonds, cashews, raisins, pumpkin seeds",
+      "allergens": "almond, cashew",
+      "description": "Almonds, cashews, raisins and pumpkin seeds. Something chewy, something crisp, something green.",
+      "price": 249,
+      "mrp": 269,
+      "variants": [
+        {
+          "id": "nutty-delight-trail-mix-single",
+          "title": "150 g",
+          "sku": "DC-020-01",
+          "price": 249,
+          "mrp": 269,
+          "stock": 55,
+          "grams": 150
+        },
+        {
+          "id": "nutty-delight-trail-mix-double",
+          "title": "2 × 150 g",
+          "sku": "DC-020-02",
+          "price": 461,
+          "mrp": 538,
+          "stock": 35,
+          "grams": 300
+        }
+      ],
+      "weight": 150,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 428,
+          "Protein (g)": 12,
+          "Carbohydrates (g)": 59,
+          "Fat (g)": 20,
+          "Sugars (g)": 7,
+          "Sodium (mg)": 320
+        },
+        "perServing30g": {
+          "Energy (kcal)": 128.4,
+          "Protein (g)": 3.6,
+          "Carbohydrates (g)": 17.7,
+          "Fat (g)": 6.0,
+          "Sugars (g)": 2.1,
+          "Sodium (mg)": 96.0
+        }
+      },
+      "image": "nutty-delight-trail-mix.webp",
+      "pack": "nutty-delight-trail-mix.webp",
+      "color": "#254A39",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Nutty Delight Trail Mix | Desi Crunch",
+      "seoDescription": "Almonds, cashews, raisins and pumpkin seeds. Something chewy, something crisp, something · Desi Crunch concept store.",
+      "related": [
+        "masala-cashews",
+        "salted-almonds",
+        "cranberry-seed-mix"
+      ],
+      "backdrop": "#10261C",
+      "lines": [
+        "NUTTY",
+        "DELIGHT"
+      ],
+      "sub": "Nut and seed trail mix",
+      "hindi": "मेवा",
+      "food": "nutty-delight-trail-mix-food.webp",
+      "back": "nutty-delight-trail-mix-back.webp"
+    },
+    {
+      "id": 21,
+      "handle": "salted-almonds",
+      "title": "Salted Almonds",
+      "category": "trail",
+      "categoryTitle": "Nuts & Trail Mix",
+      "flavour": "Sea salt",
+      "ingredients": "Almonds, salt, rice bran oil",
+      "allergens": "almond",
+      "description": "Whole almonds with a clean salt finish. Nothing in the way of the nut.",
+      "price": 229,
+      "mrp": 249,
+      "variants": [
+        {
+          "id": "salted-almonds-single",
+          "title": "150 g",
+          "sku": "DC-021-01",
+          "price": 229,
+          "mrp": 249,
+          "stock": 56,
+          "grams": 150
+        },
+        {
+          "id": "salted-almonds-double",
+          "title": "2 × 150 g",
+          "sku": "DC-021-02",
+          "price": 424,
+          "mrp": 498,
+          "stock": 36,
+          "grams": 300
+        }
+      ],
+      "weight": 150,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 437,
+          "Protein (g)": 13,
+          "Carbohydrates (g)": 60,
+          "Fat (g)": 14,
+          "Sugars (g)": 8,
+          "Sodium (mg)": 327
+        },
+        "perServing30g": {
+          "Energy (kcal)": 131.1,
+          "Protein (g)": 3.9,
+          "Carbohydrates (g)": 18.0,
+          "Fat (g)": 4.2,
+          "Sugars (g)": 2.4,
+          "Sodium (mg)": 98.1
+        }
+      },
+      "image": "salted-almonds.webp",
+      "pack": "salted-almonds.webp",
+      "color": "#3B5A7E",
+      "bestseller": false,
+      "new": true,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Salted Almonds | Desi Crunch",
+      "seoDescription": "Whole almonds with a clean salt finish. Nothing in the way of the · Desi Crunch concept store.",
+      "related": [
+        "masala-cashews",
+        "nutty-delight-trail-mix",
+        "cranberry-seed-mix"
+      ],
+      "backdrop": "#1B2C41",
+      "lines": [
+        "SALTED",
+        "ALMONDS"
+      ],
+      "sub": "Roasted whole almonds",
+      "hindi": "बादाम",
+      "food": "salted-almonds-food.webp",
+      "back": "salted-almonds-back.webp"
+    },
+    {
+      "id": 22,
+      "handle": "cranberry-seed-mix",
+      "title": "Cranberry Seed Mix",
+      "category": "trail",
+      "categoryTitle": "Nuts & Trail Mix",
+      "flavour": "Sweet & tangy",
+      "ingredients": "Cranberries, sunflower seeds, almonds",
+      "allergens": "almond",
+      "description": "Tart cranberries against sunflower seeds and almonds. Bright enough to scatter over curd.",
+      "price": 219,
+      "mrp": 239,
+      "variants": [
+        {
+          "id": "cranberry-seed-mix-single",
+          "title": "150 g",
+          "sku": "DC-022-01",
+          "price": 219,
+          "mrp": 239,
+          "stock": 57,
+          "grams": 150
+        },
+        {
+          "id": "cranberry-seed-mix-double",
+          "title": "2 × 150 g",
+          "sku": "DC-022-02",
+          "price": 405,
+          "mrp": 478,
+          "stock": 37,
+          "grams": 300
+        }
+      ],
+      "weight": 150,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 446,
+          "Protein (g)": 14,
+          "Carbohydrates (g)": 61,
+          "Fat (g)": 15,
+          "Sugars (g)": 9,
+          "Sodium (mg)": 334
+        },
+        "perServing30g": {
+          "Energy (kcal)": 133.8,
+          "Protein (g)": 4.2,
+          "Carbohydrates (g)": 18.3,
+          "Fat (g)": 4.5,
+          "Sugars (g)": 2.7,
+          "Sodium (mg)": 100.2
+        }
+      },
+      "image": "cranberry-seed-mix.webp",
+      "pack": "cranberry-seed-mix.webp",
+      "color": "#98193A",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Cranberry Seed Mix | Desi Crunch",
+      "seoDescription": "Tart cranberries against sunflower seeds and almonds. Bright enough to scatter over · Desi Crunch concept store.",
+      "related": [
+        "masala-cashews",
+        "nutty-delight-trail-mix",
+        "salted-almonds"
+      ],
+      "backdrop": "#4A0A1C",
+      "lines": [
+        "CRANBERRY",
+        "SEED"
+      ],
+      "sub": "Fruit, seed and almond mix",
+      "hindi": "मेवा",
+      "food": "cranberry-seed-mix-food.webp",
+      "back": "cranberry-seed-mix-back.webp"
+    },
+    {
+      "id": 23,
+      "handle": "besan-laddoo",
+      "title": "Besan Laddoo",
+      "category": "sweets",
+      "categoryTitle": "Indian Sweets",
+      "flavour": "Sweet & tangy",
+      "ingredients": "Besan, ghee, sugar, cardamom",
+      "allergens": "ghee",
+      "description": "Gram flour, ghee, sugar and cardamom, rolled round. Festival mood on an ordinary Tuesday.",
+      "price": 199,
+      "mrp": 219,
+      "variants": [
+        {
+          "id": "besan-laddoo-single",
+          "title": "150 g",
+          "sku": "DC-023-01",
+          "price": 199,
+          "mrp": 219,
+          "stock": 58,
+          "grams": 150
+        },
+        {
+          "id": "besan-laddoo-double",
+          "title": "2 × 150 g",
+          "sku": "DC-023-02",
+          "price": 368,
+          "mrp": 438,
+          "stock": 38,
+          "grams": 300
+        }
+      ],
+      "weight": 150,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 455,
+          "Protein (g)": 15,
+          "Carbohydrates (g)": 62,
+          "Fat (g)": 16,
+          "Sugars (g)": 10,
+          "Sodium (mg)": 341
+        },
+        "perServing30g": {
+          "Energy (kcal)": 136.5,
+          "Protein (g)": 4.5,
+          "Carbohydrates (g)": 18.6,
+          "Fat (g)": 4.8,
+          "Sugars (g)": 3.0,
+          "Sodium (mg)": 102.3
+        }
+      },
+      "image": "besan-laddoo.webp",
+      "pack": "besan-laddoo.webp",
+      "color": "#EBA615",
+      "bestseller": true,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Besan Laddoo | Desi Crunch",
+      "seoDescription": "Gram flour, ghee, sugar and cardamom, rolled round. Festival mood on an ordinary · Desi Crunch concept store.",
+      "related": [
+        "til-gur-bites",
+        "coconut-nariyal-bites"
+      ],
+      "backdrop": "#7C5205",
+      "lines": [
+        "BESAN",
+        "LADDOO"
+      ],
+      "sub": "Cardamom gram-flour sweet",
+      "hindi": "बेसन लड्डू",
+      "food": "besan-laddoo-food.webp",
+      "back": "besan-laddoo-back.webp"
+    },
+    {
+      "id": 24,
+      "handle": "til-gur-bites",
+      "title": "Til Gur Bites",
+      "category": "sweets",
+      "categoryTitle": "Indian Sweets",
+      "flavour": "Sweet & tangy",
+      "ingredients": "Sesame, jaggery, ghee",
+      "allergens": "sesame, ghee",
+      "description": "Sesame and jaggery with a little ghee. A winter favourite that needs no occasion.",
+      "price": 149,
+      "mrp": 169,
+      "variants": [
+        {
+          "id": "til-gur-bites-single",
+          "title": "150 g",
+          "sku": "DC-024-01",
+          "price": 149,
+          "mrp": 169,
+          "stock": 59,
+          "grams": 150
+        },
+        {
+          "id": "til-gur-bites-double",
+          "title": "2 × 150 g",
+          "sku": "DC-024-02",
+          "price": 276,
+          "mrp": 338,
+          "stock": 39,
+          "grams": 300
+        }
+      ],
+      "weight": 150,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 464,
+          "Protein (g)": 8,
+          "Carbohydrates (g)": 55,
+          "Fat (g)": 17,
+          "Sugars (g)": 11,
+          "Sodium (mg)": 348
+        },
+        "perServing30g": {
+          "Energy (kcal)": 139.2,
+          "Protein (g)": 2.4,
+          "Carbohydrates (g)": 16.5,
+          "Fat (g)": 5.1,
+          "Sugars (g)": 3.3,
+          "Sodium (mg)": 104.4
+        }
+      },
+      "image": "til-gur-bites.webp",
+      "pack": "til-gur-bites.webp",
+      "color": "#87582A",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Til Gur Bites | Desi Crunch",
+      "seoDescription": "Sesame and jaggery with a little ghee. A winter favourite that needs no · Desi Crunch concept store.",
+      "related": [
+        "besan-laddoo",
+        "coconut-nariyal-bites"
+      ],
+      "backdrop": "#41280F",
+      "lines": [
+        "TIL",
+        "GUR"
+      ],
+      "sub": "Sesame and jaggery bites",
+      "hindi": "तिल गुड़",
+      "food": "til-gur-bites-food.webp",
+      "back": "til-gur-bites-back.webp"
+    },
+    {
+      "id": 25,
+      "handle": "coconut-nariyal-bites",
+      "title": "Coconut Nariyal Bites",
+      "category": "sweets",
+      "categoryTitle": "Indian Sweets",
+      "flavour": "Mild & creamy",
+      "ingredients": "Coconut, sugar, milk powder",
+      "allergens": "milk",
+      "description": "Snow-white coconut bites with a milky softness. A small sweet to end a meal.",
+      "price": 179,
+      "mrp": 199,
+      "variants": [
+        {
+          "id": "coconut-nariyal-bites-single",
+          "title": "150 g",
+          "sku": "DC-025-01",
+          "price": 179,
+          "mrp": 199,
+          "stock": 60,
+          "grams": 150
+        },
+        {
+          "id": "coconut-nariyal-bites-double",
+          "title": "2 × 150 g",
+          "sku": "DC-025-02",
+          "price": 331,
+          "mrp": 398,
+          "stock": 40,
+          "grams": 300
+        }
+      ],
+      "weight": 150,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 473,
+          "Protein (g)": 9,
+          "Carbohydrates (g)": 56,
+          "Fat (g)": 18,
+          "Sugars (g)": 12,
+          "Sodium (mg)": 355
+        },
+        "perServing30g": {
+          "Energy (kcal)": 141.9,
+          "Protein (g)": 2.7,
+          "Carbohydrates (g)": 16.8,
+          "Fat (g)": 5.4,
+          "Sugars (g)": 3.6,
+          "Sodium (mg)": 106.5
+        }
+      },
+      "image": "coconut-nariyal-bites.webp",
+      "pack": "coconut-nariyal-bites.webp",
+      "color": "#EBE4D5",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Coconut Nariyal Bites | Desi Crunch",
+      "seoDescription": "Snow-white coconut bites with a milky softness. A small sweet to end a · Desi Crunch concept store.",
+      "related": [
+        "besan-laddoo",
+        "til-gur-bites"
+      ],
+      "backdrop": "#8F826A",
+      "lines": [
+        "COCONUT",
+        "NARIYAL"
+      ],
+      "sub": "Coconut sweet bites",
+      "hindi": "नारियल",
+      "food": "coconut-nariyal-bites-food.webp",
+      "back": "coconut-nariyal-bites-back.webp"
+    },
+    {
+      "id": 26,
+      "handle": "cardamom-oat-granola",
+      "title": "Cardamom Oat Granola",
+      "category": "breakfast",
+      "categoryTitle": "Breakfast Essentials",
+      "flavour": "Mild & creamy",
+      "ingredients": "Oats, almonds, cardamom, jaggery",
+      "allergens": "almond, oat",
+      "description": "Oat clusters and almonds with jaggery and green cardamom. Smells like someone made kheer for breakfast.",
+      "price": 249,
+      "mrp": 269,
+      "variants": [
+        {
+          "id": "cardamom-oat-granola-single",
+          "title": "250 g",
+          "sku": "DC-026-01",
+          "price": 249,
+          "mrp": 269,
+          "stock": 61,
+          "grams": 250
+        },
+        {
+          "id": "cardamom-oat-granola-double",
+          "title": "2 × 250 g",
+          "sku": "DC-026-02",
+          "price": 461,
+          "mrp": 538,
+          "stock": 41,
+          "grams": 500
+        }
+      ],
+      "weight": 250,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 482,
+          "Protein (g)": 10,
+          "Carbohydrates (g)": 57,
+          "Fat (g)": 19,
+          "Sugars (g)": 13,
+          "Sodium (mg)": 362
+        },
+        "perServing30g": {
+          "Energy (kcal)": 144.6,
+          "Protein (g)": 3.0,
+          "Carbohydrates (g)": 17.1,
+          "Fat (g)": 5.7,
+          "Sugars (g)": 3.9,
+          "Sodium (mg)": 108.6
+        }
+      },
+      "image": "cardamom-oat-granola.webp",
+      "pack": "cardamom-oat-granola.webp",
+      "color": "#6C8D9F",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Cardamom Oat Granola | Desi Crunch",
+      "seoDescription": "Oat clusters and almonds with jaggery and green cardamom. Smells like someone made kheer for · Desi Crunch concept store.",
+      "related": [
+        "cocoa-millet-muesli",
+        "fruit-nut-porridge"
+      ],
+      "backdrop": "#31454F",
+      "lines": [
+        "CARDAMOM",
+        "GRANOLA"
+      ],
+      "sub": "Oat and almond clusters",
+      "hindi": "इलायची",
+      "food": "cardamom-oat-granola-food.webp",
+      "back": "cardamom-oat-granola-back.webp"
+    },
+    {
+      "id": 27,
+      "handle": "cocoa-millet-muesli",
+      "title": "Cocoa Millet Muesli",
+      "category": "breakfast",
+      "categoryTitle": "Breakfast Essentials",
+      "flavour": "Chocolate",
+      "ingredients": "Millets, oats, cocoa, raisins",
+      "allergens": "oat",
+      "description": "Millets, oats, cocoa and raisins. Pour cold milk over it and wait for the bowl to turn chocolatey.",
+      "price": 249,
+      "mrp": 269,
+      "variants": [
+        {
+          "id": "cocoa-millet-muesli-single",
+          "title": "250 g",
+          "sku": "DC-027-01",
+          "price": 249,
+          "mrp": 269,
+          "stock": 62,
+          "grams": 250
+        },
+        {
+          "id": "cocoa-millet-muesli-double",
+          "title": "2 × 250 g",
+          "sku": "DC-027-02",
+          "price": 461,
+          "mrp": 538,
+          "stock": 42,
+          "grams": 500
+        }
+      ],
+      "weight": 250,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 410,
+          "Protein (g)": 11,
+          "Carbohydrates (g)": 58,
+          "Fat (g)": 20,
+          "Sugars (g)": 5,
+          "Sodium (mg)": 369
+        },
+        "perServing30g": {
+          "Energy (kcal)": 123.0,
+          "Protein (g)": 3.3,
+          "Carbohydrates (g)": 17.4,
+          "Fat (g)": 6.0,
+          "Sugars (g)": 1.5,
+          "Sodium (mg)": 110.7
+        }
+      },
+      "image": "cocoa-millet-muesli.webp",
+      "pack": "cocoa-millet-muesli.webp",
+      "color": "#49302B",
+      "bestseller": false,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Cocoa Millet Muesli | Desi Crunch",
+      "seoDescription": "Millets, oats, cocoa and raisins. Pour cold milk over it and wait for the bowl to turn · Desi Crunch concept store.",
+      "related": [
+        "cardamom-oat-granola",
+        "fruit-nut-porridge"
+      ],
+      "backdrop": "#201412",
+      "lines": [
+        "COCOA",
+        "MUESLI"
+      ],
+      "sub": "Millet, oats and raisins",
+      "hindi": "कोको",
+      "food": "cocoa-millet-muesli-food.webp",
+      "back": "cocoa-millet-muesli-back.webp"
+    },
+    {
+      "id": 28,
+      "handle": "fruit-nut-porridge",
+      "title": "Fruit & Nut Porridge",
+      "category": "breakfast",
+      "categoryTitle": "Breakfast Essentials",
+      "flavour": "Sweet & tangy",
+      "ingredients": "Oats, almonds, dates, raisins",
+      "allergens": "almond, oat",
+      "description": "Oats with almonds, dates and raisins. A warm, slow bowl that sweetens as it cooks.",
+      "price": 199,
+      "mrp": 219,
+      "variants": [
+        {
+          "id": "fruit-nut-porridge-single",
+          "title": "250 g",
+          "sku": "DC-028-01",
+          "price": 199,
+          "mrp": 219,
+          "stock": 63,
+          "grams": 250
+        },
+        {
+          "id": "fruit-nut-porridge-double",
+          "title": "2 × 250 g",
+          "sku": "DC-028-02",
+          "price": 368,
+          "mrp": 438,
+          "stock": 43,
+          "grams": 500
+        }
+      ],
+      "weight": 250,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian",
+        "Plant-based recipe"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 419,
+          "Protein (g)": 12,
+          "Carbohydrates (g)": 59,
+          "Fat (g)": 14,
+          "Sugars (g)": 6,
+          "Sodium (mg)": 376
+        },
+        "perServing30g": {
+          "Energy (kcal)": 125.7,
+          "Protein (g)": 3.6,
+          "Carbohydrates (g)": 17.7,
+          "Fat (g)": 4.2,
+          "Sugars (g)": 1.8,
+          "Sodium (mg)": 112.8
+        }
+      },
+      "image": "fruit-nut-porridge.webp",
+      "pack": "fruit-nut-porridge.webp",
+      "color": "#C7896A",
+      "bestseller": false,
+      "new": true,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "Fruit & Nut Porridge | Desi Crunch",
+      "seoDescription": "Oats with almonds, dates and raisins. A warm, slow bowl that sweetens as it · Desi Crunch concept store.",
+      "related": [
+        "cardamom-oat-granola",
+        "cocoa-millet-muesli"
+      ],
+      "backdrop": "#6B4330",
+      "lines": [
+        "FRUIT & NUT",
+        "PORRIDGE"
+      ],
+      "sub": "Oats, dates and almonds",
+      "hindi": "नाश्ता",
+      "food": "fruit-nut-porridge-food.webp",
+      "back": "fruit-nut-porridge-back.webp"
+    },
+    {
+      "id": 29,
+      "handle": "the-chai-club-hamper",
+      "title": "The Chai Club Hamper",
+      "category": "gifts",
+      "categoryTitle": "Gift Hampers",
+      "flavour": "Assorted",
+      "ingredients": "Assorted snacks, see individual labels",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "An assortment chosen to sit beside a pot of chai. Gift it, or keep it for visitors who never arrive.",
+      "price": 699,
+      "mrp": 799,
+      "variants": [
+        {
+          "id": "the-chai-club-hamper-single",
+          "title": "400 g",
+          "sku": "DC-029-01",
+          "price": 699,
+          "mrp": 799,
+          "stock": 64,
+          "grams": 400
+        }
+      ],
+      "weight": 400,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 428,
+          "Protein (g)": 13,
+          "Carbohydrates (g)": 60,
+          "Fat (g)": 15,
+          "Sugars (g)": 7,
+          "Sodium (mg)": 383
+        },
+        "perServing30g": {
+          "Energy (kcal)": 128.4,
+          "Protein (g)": 3.9,
+          "Carbohydrates (g)": 18.0,
+          "Fat (g)": 4.5,
+          "Sugars (g)": 2.1,
+          "Sodium (mg)": 114.9
+        }
+      },
+      "image": "the-chai-club-hamper.webp",
+      "pack": "the-chai-club-hamper.webp",
+      "color": "#1D3A31",
+      "bestseller": true,
+      "new": false,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "The Chai Club Hamper | Desi Crunch",
+      "seoDescription": "An assortment chosen to sit beside a pot of chai. Gift it, or keep it for visitors who never · Desi Crunch concept store.",
+      "related": [
+        "the-grand-desi-hamper"
+      ],
+      "backdrop": "#0C1C17",
+      "lines": [
+        "THE CHAI",
+        "CLUB"
+      ],
+      "sub": "A hamper for tea time",
+      "hindi": "तोहफ़ा",
+      "food": "the-chai-club-hamper-food.webp",
+      "back": null
+    },
+    {
+      "id": 30,
+      "handle": "the-grand-desi-hamper",
+      "title": "The Grand Desi Hamper",
+      "category": "gifts",
+      "categoryTitle": "Gift Hampers",
+      "flavour": "Assorted",
+      "ingredients": "Assorted snacks, see individual labels",
+      "allergens": "Cross-contact not verified; check final label.",
+      "description": "The big box: a generous assortment from across the pantry, for weddings, festivals and very good news.",
+      "price": 1199,
+      "mrp": 1299,
+      "variants": [
+        {
+          "id": "the-grand-desi-hamper-single",
+          "title": "750 g",
+          "sku": "DC-030-01",
+          "price": 1199,
+          "mrp": 1299,
+          "stock": 65,
+          "grams": 750
+        }
+      ],
+      "weight": 750,
+      "vegetarian": true,
+      "diet": [
+        "Vegetarian"
+      ],
+      "shelfLife": "Sample: 4 months; verify before launch.",
+      "storage": "Store sealed in a cool, dry place. Reseal after opening.",
+      "nutrition": {
+        "basis": "Illustrative only; not laboratory tested",
+        "per100g": {
+          "Energy (kcal)": 437,
+          "Protein (g)": 14,
+          "Carbohydrates (g)": 61,
+          "Fat (g)": 16,
+          "Sugars (g)": 8,
+          "Sodium (mg)": 390
+        },
+        "perServing30g": {
+          "Energy (kcal)": 131.1,
+          "Protein (g)": 4.2,
+          "Carbohydrates (g)": 18.3,
+          "Fat (g)": 4.8,
+          "Sugars (g)": 2.4,
+          "Sodium (mg)": 117.0
+        }
+      },
+      "image": "the-grand-desi-hamper.webp",
+      "pack": "the-grand-desi-hamper.webp",
+      "color": "#591521",
+      "bestseller": false,
+      "new": true,
+      "manufacturer": "Merchant to provide verified manufacturer/packer details",
+      "fssai": "Merchant to provide verified licence details",
+      "hsn": "Merchant to verify HSN",
+      "seoTitle": "The Grand Desi Hamper | Desi Crunch",
+      "seoDescription": "The big box: a generous assortment from across the pantry, for weddings, festivals and very good · Desi Crunch concept store.",
+      "related": [
+        "the-chai-club-hamper"
+      ],
+      "backdrop": "#2A080E",
+      "lines": [
+        "THE GRAND",
+        "DESI"
+      ],
+      "sub": "The big celebration hamper",
+      "hindi": "तोहफ़ा",
+      "food": "the-grand-desi-hamper-food.webp",
+      "back": null
+    }
+  ]
+}

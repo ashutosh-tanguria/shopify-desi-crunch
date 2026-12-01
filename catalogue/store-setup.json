@@ -1,0 +1,209 @@
+{
+  "collections": [
+    {
+      "handle": "makhana",
+      "title": "Roasted Makhana",
+      "rule": "Tag equals makhana"
+    },
+    {
+      "handle": "namkeen",
+      "title": "Healthy Namkeen",
+      "rule": "Tag equals namkeen"
+    },
+    {
+      "handle": "millet",
+      "title": "Millet Snacks",
+      "rule": "Tag equals millet"
+    },
+    {
+      "handle": "bars",
+      "title": "Energy & Protein Bars",
+      "rule": "Tag equals bars"
+    },
+    {
+      "handle": "trail",
+      "title": "Nuts & Trail Mix",
+      "rule": "Tag equals trail"
+    },
+    {
+      "handle": "sweets",
+      "title": "Indian Sweets",
+      "rule": "Tag equals sweets"
+    },
+    {
+      "handle": "breakfast",
+      "title": "Breakfast Essentials",
+      "rule": "Tag equals breakfast"
+    },
+    {
+      "handle": "gifts",
+      "title": "Gift Hampers",
+      "rule": "Tag equals gifts"
+    },
+    {
+      "handle": "bestsellers",
+      "title": "Best sellers",
+      "rule": "Tag equals bestseller"
+    },
+    {
+      "handle": "new",
+      "title": "New launches",
+      "rule": "Tag equals new"
+    },
+    {
+      "handle": "healthy",
+      "title": "Plant-based recipes",
+      "rule": "Tag equals Plant-based recipe"
+    },
+    {
+      "handle": "traditional",
+      "title": "Traditional snacks",
+      "rule": "Manual: namkeen and sweets"
+    },
+    {
+      "handle": "protein",
+      "title": "Energy & protein bars",
+      "rule": "Tag equals bars"
+    },
+    {
+      "handle": "combos",
+      "title": "Combo offers",
+      "rule": "Manual: products with multi-pack variants"
+    }
+  ],
+  "pages": [
+    {
+      "handle": "build-a-box",
+      "title": "Build your own snack box",
+      "template_suffix": "box",
+      "body_html": ""
+    },
+    {
+      "handle": "subscription",
+      "title": "Subscription plans",
+      "template_suffix": "subscription",
+      "body_html": ""
+    },
+    {
+      "handle": "wishlist",
+      "title": "Wishlist",
+      "template_suffix": "wishlist",
+      "body_html": ""
+    },
+    {
+      "handle": "contact",
+      "title": "Contact us",
+      "template_suffix": "contact",
+      "body_html": "<p>Add your verified contact us content here before publishing.</p>"
+    },
+    {
+      "handle": "corporate",
+      "title": "Corporate gifting",
+      "template_suffix": "b2b",
+      "body_html": "<p>Add your verified corporate gifting content here before publishing.</p>"
+    },
+    {
+      "handle": "bulk",
+      "title": "Bulk orders",
+      "template_suffix": "b2b",
+      "body_html": "<p>Add your verified bulk orders content here before publishing.</p>"
+    },
+    {
+      "handle": "distributor",
+      "title": "Become a distributor",
+      "template_suffix": "b2b",
+      "body_html": "<p>Add your verified become a distributor content here before publishing.</p>"
+    },
+    {
+      "handle": "locator",
+      "title": "Store locator",
+      "template_suffix": "locator",
+      "body_html": ""
+    },
+    {
+      "handle": "tracking",
+      "title": "Order tracking",
+      "template_suffix": "tracking",
+      "body_html": ""
+    },
+    {
+      "handle": "about",
+      "title": "About us",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified about us content here before publishing.</p>"
+    },
+    {
+      "handle": "ingredients",
+      "title": "Our ingredients",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified our ingredients content here before publishing.</p>"
+    },
+    {
+      "handle": "manufacturing",
+      "title": "Our manufacturing process",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified our manufacturing process content here before publishing.</p>"
+    },
+    {
+      "handle": "quality",
+      "title": "Nutrition & quality",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified nutrition & quality content here before publishing.</p>"
+    },
+    {
+      "handle": "faq",
+      "title": "FAQ",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified faq content here before publishing.</p>"
+    },
+    {
+      "handle": "shipping",
+      "title": "Shipping policy",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified shipping policy content here before publishing.</p>"
+    },
+    {
+      "handle": "refund",
+      "title": "Cancellation and refunds",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified cancellation and refunds content here before publishing.</p>"
+    },
+    {
+      "handle": "privacy",
+      "title": "Privacy policy",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified privacy policy content here before publishing.</p>"
+    },
+    {
+      "handle": "terms",
+      "title": "Terms and conditions",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified terms and conditions content here before publishing.</p>"
+    },
+    {
+      "handle": "recipes",
+      "title": "Recipes and food journal",
+      "template_suffix": "",
+      "body_html": "<p>Add your verified recipes and food journal content here before publishing.</p>"
+    }
+  ],
+  "menu_suggestions": {
+    "main": [
+      "/collections/all",
+      "/collections/bestsellers",
+      "/collections/gifts",
+      "/pages/build-a-box",
+      "/pages/subscription"
+    ],
+    "categories": [
+      "/collections/makhana",
+      "/collections/namkeen",
+      "/collections/millet",
+      "/collections/bars",
+      "/collections/trail",
+      "/collections/sweets",
+      "/collections/breakfast",
+      "/collections/gifts"
+    ]
+  }
+}
