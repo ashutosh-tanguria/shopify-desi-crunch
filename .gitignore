@@ -1,0 +1,24 @@
+
+# Dependencies and generated files
+node_modules/
+.next/
+dist/
+build/
+coverage/
+.cache/
+.vercel/
+.netlify/
+__pycache__/
+*.log
+*.zip
+.DS_Store
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+credentials.json
+secrets.json
