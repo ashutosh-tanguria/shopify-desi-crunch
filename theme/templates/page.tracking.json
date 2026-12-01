@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "special",
+      "settings": {
+        "mode": "tracking"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

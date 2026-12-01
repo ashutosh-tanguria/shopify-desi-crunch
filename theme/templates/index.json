@@ -1,0 +1,230 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {}
+    },
+    "ticker": {
+      "type": "marquee",
+      "settings": {}
+    },
+    "statement": {
+      "type": "statement",
+      "settings": {},
+      "blocks": {
+        "fact_1": {
+          "type": "fact",
+          "settings": {
+            "value": "30",
+            "label": "flavours in the index"
+          }
+        },
+        "fact_2": {
+          "type": "fact",
+          "settings": {
+            "value": "8",
+            "label": "shelves, from makhana to mithai"
+          }
+        },
+        "fact_3": {
+          "type": "fact",
+          "settings": {
+            "value": "4–12",
+            "label": "packs in a box you build"
+          }
+        }
+      },
+      "block_order": [
+        "fact_1",
+        "fact_2",
+        "fact_3"
+      ]
+    },
+    "best": {
+      "type": "featured",
+      "settings": {
+        "heading": "The ones that go first.",
+        "collection": "bestsellers",
+        "link_label": "All best sellers"
+      }
+    },
+    "shelves": {
+      "type": "categories",
+      "settings": {}
+    },
+    "chai": {
+      "type": "feature",
+      "settings": {}
+    },
+    "box": {
+      "type": "campaign-duo",
+      "settings": {
+        "show_box": true,
+        "show_sub": false
+      }
+    },
+    "moods": {
+      "type": "moods",
+      "settings": {},
+      "blocks": {
+        "mood_1": {
+          "type": "mood",
+          "settings": {
+            "tag": "Hot & spicy"
+          }
+        },
+        "mood_2": {
+          "type": "mood",
+          "settings": {
+            "tag": "Tangy & fresh"
+          }
+        },
+        "mood_3": {
+          "type": "mood",
+          "settings": {
+            "tag": "Sweet & tangy"
+          }
+        },
+        "mood_4": {
+          "type": "mood",
+          "settings": {
+            "tag": "Sea salt"
+          }
+        },
+        "mood_5": {
+          "type": "mood",
+          "settings": {
+            "tag": "Chocolate"
+          }
+        },
+        "mood_6": {
+          "type": "mood",
+          "settings": {
+            "tag": "Mild & creamy"
+          }
+        }
+      },
+      "block_order": [
+        "mood_1",
+        "mood_2",
+        "mood_3",
+        "mood_4",
+        "mood_5",
+        "mood_6"
+      ]
+    },
+    "story": {
+      "type": "story",
+      "settings": {},
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "hindi": "मखाना",
+            "title": "Makhana",
+            "text": "The popped seed of a water lily that grows in ponds, with Bihar at the heart of the harvest.",
+            "art": "himalayan-salt-makhana",
+            "link": "shopify://collections/makhana",
+            "link_label": "Makhana flavours"
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "hindi": "बाजरा",
+            "title": "Millets",
+            "text": "Jowar, ragi and bajra fed Indian kitchens for centuries. Here they come back with plenty of snap.",
+            "art": "bajra-jeera-bites",
+            "link": "shopify://collections/millet",
+            "link_label": "The millet shelf"
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "hindi": "तिल गुड़",
+            "title": "Sesame and jaggery",
+            "text": "The winter pairing that needs no introduction.",
+            "art": "til-gur-bites",
+            "link": "shopify://collections/sweets",
+            "link_label": "The sweet shelf"
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "hindi": "मसाला",
+            "title": "Spice",
+            "text": "Chilli, cumin, amchur, cardamom. The part that tells you which flavour you are holding.",
+            "art": "chana-jor-garam",
+            "link": "shopify://collections/namkeen",
+            "link_label": "The namkeen shelf"
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "rhythm": {
+      "type": "campaign-duo",
+      "settings": {
+        "show_box": false,
+        "show_sub": true
+      }
+    },
+    "gifting": {
+      "type": "gifting",
+      "settings": {},
+      "blocks": {
+        "tile_1": {
+          "type": "tile",
+          "settings": {
+            "title": "Gift hampers",
+            "text": "For tea tables and big celebrations.",
+            "label": "Shop hampers",
+            "link": "shopify://collections/gifts",
+            "art": "cat-gifts"
+          }
+        },
+        "tile_2": {
+          "type": "tile",
+          "settings": {
+            "title": "Festive and office orders",
+            "text": "Tell us the count, the city and the date.",
+            "label": "Start an enquiry",
+            "link": "shopify://pages/corporate",
+            "art": "cat-sweets"
+          }
+        }
+      },
+      "block_order": [
+        "tile_1",
+        "tile_2"
+      ]
+    },
+    "journal": {
+      "type": "journal",
+      "settings": {
+        "blog": "news"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "ticker",
+    "statement",
+    "best",
+    "shelves",
+    "chai",
+    "box",
+    "moods",
+    "story",
+    "rhythm",
+    "gifting",
+    "journal"
+  ]
+}
