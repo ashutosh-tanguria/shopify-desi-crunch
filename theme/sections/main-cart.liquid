@@ -1,0 +1,45 @@
+{% render 'page-head', title: 'Your bag.' %}
+<section class="wrap sec--tight" style="padding-bottom:110px" data-cart-section="{{ section.id }}">
+  {%- if cart.item_count == 0 -%}
+    <div class="empty"><h2 class="h-md">Your bag is empty.</h2><p>The pantry is waiting.</p><a class="btn" href="{{ routes.all_products_collection_url }}"><span>Start shopping</span>{% render 'icon', name: 'arrow' %}</a></div>
+  {%- else -%}
+  <div class="cartgrid">
+    <div>
+      <h2 class="sr">Items</h2>
+      {%- assign threshold = settings.shipping_threshold | times: 100 -%}
+      {%- if threshold > 0 and cart.currency.iso_code == 'INR' -%}
+        {%- assign left = threshold | minus: cart.total_price -%}
+        <div class="ship"><span>{% if left > 0 %}{{ left | money }} to free delivery (confirmed at checkout){% else %}Free delivery threshold reached (confirmed at checkout){% endif %}</span><div class="meter"><i style="width:{{ cart.total_price | times: 100 | divided_by: threshold | at_most: 100 }}%"></i></div></div>
+      {%- endif -%}
+      <form action="{{ routes.cart_url }}" method="post" id="CartForm">
+        {%- for item in cart.items -%}
+          {%- capture color -%}{%- render 'flavour', product: item.product, field: 'color' -%}{%- endcapture -%}
+          <article class="line" style="--f:{{ color }}">
+            <a class="card-media" href="{{ item.url }}" tabindex="-1" aria-hidden="true">{%- if item.image -%}{{ item.image | image_url: width: 240 | image_tag: class: 'pack', alt: '' }}{%- else -%}{% render 'product-image', product: item.product, width: 240 %}{%- endif -%}</a>
+            <div><h3><a href="{{ item.url }}">{{ item.product.title | escape }}</a></h3>
+              <small>{% unless item.product.has_only_default_variant %}{{ item.variant.title | escape }}{% endunless %}{% if item.selling_plan_allocation %} · {{ item.selling_plan_allocation.selling_plan.name | escape }}{% endif %}</small>
+              {%- for property in item.properties -%}{%- assign first = property.first | slice: 0 -%}{%- if property.last != blank and first != '_' -%}<small>{{ property.first | escape }}: {{ property.last | escape }}</small>{%- endif -%}{%- endfor -%}
+              {%- for allocation in item.line_level_discount_allocations -%}<small>{{ allocation.discount_application.title | escape }} −{{ allocation.amount | money }}</small>{%- endfor -%}
+              <div class="qty qty--sm"><button type="button" data-change="{{ item.key }}" data-q="{{ item.quantity | minus: 1 }}" aria-label="Decrease {{ item.product.title | escape }}">−</button><input type="number" name="updates[]" value="{{ item.quantity }}" min="0" data-line-input="{{ item.key }}" aria-label="Quantity of {{ item.product.title | escape }}"><button type="button" data-change="{{ item.key }}" data-q="{{ item.quantity | plus: 1 }}" aria-label="Increase {{ item.product.title | escape }}">+</button></div>
+            </div>
+            <div class="line-end"><span class="price">{{ item.final_line_price | money }}</span><a class="line-remove" href="{{ item.url_to_remove }}" data-change="{{ item.key }}" data-q="0" aria-label="Remove {{ item.product.title | escape }}">Remove</a></div>
+          </article>
+        {%- endfor -%}
+        <noscript><button class="btn btn--line" type="submit" name="update">Update bag</button></noscript>
+        {%- if section.settings.show_note -%}<label class="field" style="margin-top:24px">Order note<textarea name="note" data-cart-note>{{ cart.note | escape }}</textarea></label>{%- endif -%}
+      </form>
+      <div style="max-width:520px">{% render 'pincode', id: 'cart' %}</div>
+    </div>
+    <aside class="summarybox"><h2 class="h-md">Summary</h2>
+      <form class="inline" data-discount-form><label class="sr" for="Discount">Discount code</label><input id="Discount" name="code" type="text" placeholder="Discount code" autocomplete="off"><button class="btn btn--sm" type="submit">Apply</button></form>
+      <div class="sum"><span>Subtotal</span><b>{{ cart.items_subtotal_price | money }}</b></div>
+      {%- for discount in cart.cart_level_discount_applications -%}<div class="sum"><span>{{ discount.title | escape }}</span><b>−{{ discount.total_allocated_amount | money }}</b></div>{%- endfor -%}
+      <div class="sum sum--total"><span>Total</span><span>{{ cart.total_price | money }}</span></div>
+      <p class="small muted">Taxes, shipping and discount codes are confirmed at checkout.</p>
+      <button class="btn btn--block" type="submit" name="checkout" form="CartForm"><span>Secure checkout</span>{% render 'icon', name: 'arrow' %}</button>
+      {%- if additional_checkout_buttons -%}<div class="additional-checkout-buttons">{{ content_for_additional_checkout_buttons }}</div>{%- endif -%}
+    </aside>
+  </div>
+  {%- endif -%}
+</section>
+{% schema %}{"name":"Shopping bag","settings":[{"type":"checkbox","id":"show_note","label":"Show order note","default":true}]}{% endschema %}

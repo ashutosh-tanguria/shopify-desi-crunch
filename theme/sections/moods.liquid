@@ -1,0 +1,17 @@
+{%- assign pool = section.settings.collection | default: collections.all -%}
+<section class="sec"><div class="wrap">
+  <h2 class="sr">Shop by flavour</h2><p class="label" style="margin-bottom:14px">{{ section.settings.heading | escape }}</p>
+  <div class="mood-tabs" role="group" aria-label="Flavour mood">
+    {%- for block in section.blocks -%}<button class="mood-tab" type="button" data-mood="{{ block.id }}" aria-pressed="{{ forloop.first }}" {{ block.shopify_attributes }}>{{ block.settings.tag | escape }}</button>{%- endfor -%}
+  </div>
+  {%- for block in section.blocks -%}
+    <div class="grid" data-mood-panel="{{ block.id }}" {% unless forloop.first %}hidden{% endunless %}>
+      {%- assign shown = 0 -%}
+      {%- for product in pool.products -%}
+        {%- if shown < 4 and product.tags contains block.settings.tag -%}{% render 'card', product: product, static: true %}{%- assign shown = shown | plus: 1 -%}{%- endif -%}
+      {%- endfor -%}
+      {%- if shown == 0 -%}<p>No products are tagged “{{ block.settings.tag | escape }}” yet.</p>{%- endif -%}
+    </div>
+  {%- endfor -%}
+</div></section>
+{% schema %}{"name":"Shop by flavour","max_blocks":6,"settings":[{"type":"text","id":"heading","label":"Heading","default":"What are you in the mood for?"},{"type":"collection","id":"collection","label":"Collection to search (first 50 products)"}],"blocks":[{"type":"mood","name":"Flavour","settings":[{"type":"text","id":"tag","label":"Product tag","default":"Hot & spicy"}]}],"presets":[{"name":"Shop by flavour"}]}{% endschema %}

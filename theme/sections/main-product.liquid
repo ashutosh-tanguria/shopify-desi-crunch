@@ -1,0 +1,139 @@
+{%- liquid
+  assign v = product.selected_or_first_available_variant
+  capture known
+    render 'flavour', product: product, field: 'known'
+  endcapture
+  capture color
+    render 'flavour', product: product, field: 'color'
+  endcapture
+  capture backdrop
+    render 'flavour', product: product, field: 'backdrop'
+  endcapture
+  capture hindi
+    render 'flavour', product: product, field: 'hindi'
+  endcapture
+  capture sub
+    render 'flavour', product: product, field: 'sub'
+  endcapture
+  capture no
+    render 'flavour', product: product, field: 'no'
+  endcapture
+  capture has_back
+    render 'flavour', product: product, field: 'back'
+  endcapture
+  assign bundled = false
+  if product.media.size == 0 and known == 'true'
+    assign bundled = true
+  endif
+  assign form_id = 'ProductForm-' | append: section.id
+  assign max = ''
+  if v.inventory_management == 'shopify' and v.inventory_policy == 'deny'
+    assign max = v.inventory_quantity
+  endif
+-%}
+<article class="pdp" style="--f:{{ color }}" data-product>
+  <div class="gallery" data-tilt>
+    <div class="gstage">
+      {%- if bundled -%}
+        <figure class="gslide gslide--word is-on" data-word="{{ hindi }}"><div class="tilt"><img src="{{ product.handle | append: '.webp' | asset_url }}" alt="{{ product.title | escape }}, front of pack render" width="900" height="1200" fetchpriority="high"></div></figure>
+        {%- if has_back == 'true' -%}<figure class="gslide"><div class="tilt"><img src="{{ product.handle | append: '-back.webp' | asset_url }}" alt="{{ product.title | escape }}, back of pack render with sample label" loading="lazy" width="900" height="1200"></div></figure>{%- endif -%}
+        <figure class="gslide gslide--cover"><img src="{{ product.handle | append: '-food.webp' | asset_url }}" alt="{{ product.title | escape }}, close view" loading="lazy" width="900" height="900"></figure>
+        {%- if product.variants.size > 1 and section.settings.twin_slide -%}<figure class="gslide gslide--duo" data-duo><div class="tilt"><img src="{{ product.handle | append: '.webp' | asset_url }}" alt="Two packs" loading="lazy"><img src="{{ product.handle | append: '.webp' | asset_url }}" alt="" loading="lazy"></div></figure>{%- endif -%}
+      {%- else -%}
+        {%- assign active_media = v.featured_media.id | default: product.featured_media.id -%}
+        {%- for media in product.media -%}
+          <figure class="gslide {% if media.id == active_media %}is-on{% endif %}" data-media="{{ media.id }}">
+            {%- case media.media_type -%}
+              {%- when 'image' -%}<div class="tilt">{{ media | image_url: width: 1400 | image_tag: widths: '500,750,1000,1400', sizes: '(max-width: 900px) 100vw, 56vw', alt: media.alt }}</div>
+              {%- else -%}{{ media | media_tag }}
+            {%- endcase -%}
+          </figure>
+        {%- else -%}<figure class="gslide is-on">{{ 'product-1' | placeholder_svg_tag }}</figure>
+        {%- endfor -%}
+      {%- endif -%}
+      <button class="zoom" type="button" data-zoom>Enlarge</button>
+    </div>
+    <div class="thumbs" role="group" aria-label="Product images">
+      {%- if bundled -%}
+        <button class="thumb" type="button" data-slide="0" aria-pressed="true" aria-label="Front of pack"><img src="{{ product.handle | append: '.webp' | asset_url }}" alt=""></button>
+        {%- assign n = 1 -%}
+        {%- if has_back == 'true' -%}<button class="thumb" type="button" data-slide="{{ n }}" aria-pressed="false" aria-label="Back of pack"><img src="{{ product.handle | append: '-back.webp' | asset_url }}" alt="" loading="lazy"></button>{%- assign n = n | plus: 1 -%}{%- endif -%}
+        <button class="thumb thumb--cover" type="button" data-slide="{{ n }}" aria-pressed="false" aria-label="Close view"><img src="{{ product.handle | append: '-food.webp' | asset_url }}" alt="" loading="lazy"></button>
+        {%- assign n = n | plus: 1 -%}
+        {%- if product.variants.size > 1 and section.settings.twin_slide -%}<button class="thumb" type="button" data-slide="{{ n }}" aria-pressed="false" aria-label="Two packs"><img src="{{ product.handle | append: '.webp' | asset_url }}" alt="" loading="lazy"><span class="card-tag">×2</span></button>{%- endif -%}
+      {%- elsif product.media.size > 1 -%}
+        {%- for media in product.media -%}<button class="thumb" type="button" data-slide="{{ forloop.index0 }}" aria-pressed="{% if media.id == active_media %}true{% else %}false{% endif %}" aria-label="Image {{ forloop.index }}">{{ media.preview_image | image_url: width: 140 | image_tag: loading: 'lazy', alt: '' }}</button>{%- endfor -%}
+      {%- endif -%}
+    </div>
+  </div>
+  <div class="buy">
+    {% render 'crumbs', title: product.title, parent_title: 'Shop', parent_url: routes.all_products_collection_url %}
+    <div class="buy-no"><span>{% if no != blank %}No. {{ no }}{% else %}{{ product.vendor | escape }}{% endif %}</span><span>{{ product.type | escape }}</span></div>
+    <h1>{{ product.title | escape }}</h1>
+    {%- if hindi != blank or sub != blank -%}<div class="sub"><span class="deva">{{ hindi }}</span><span>{{ sub }}</span></div>{%- endif -%}
+    <div class="price" data-price>{{ v.price | money }}{% if v.compare_at_price > v.price %}<s>{{ v.compare_at_price | money }}</s>{% endif %}</div>
+    <p class="small muted">{% if cart.taxes_included %}Inclusive of taxes.{% else %}Taxes calculated at checkout.{% endif %} Shipping calculated at checkout.</p>
+    {%- if product.description != blank -%}<div class="buy-desc">{{ product.description }}</div>{%- endif -%}
+    {%- form 'product', product, id: form_id, class: 'dc-add-form', data-product-form: 'true' -%}
+      {%- if product.has_only_default_variant -%}
+        <input type="radio" name="id" value="{{ v.id }}" data-variant data-price="{{ v.price | money | escape }}" data-amount="{{ v.price }}" data-compare="{% if v.compare_at_price > v.price %}{{ v.compare_at_price | money | escape }}{% endif %}" data-available="{{ v.available }}" data-max="{{ max }}" data-title="" data-sku="{{ v.sku | escape }}" checked hidden>
+      {%- else -%}
+        <fieldset class="opts"><legend class="opt-label">{{ product.options_with_values | map: 'name' | join: ' / ' | escape }}</legend>
+          {%- for variant in product.variants -%}
+            {%- assign vmax = '' -%}{%- if variant.inventory_management == 'shopify' and variant.inventory_policy == 'deny' -%}{%- assign vmax = variant.inventory_quantity -%}{%- endif -%}
+            <label class="opt {% unless variant.available %}is-out{% endunless %}"><input type="radio" name="id" value="{{ variant.id }}" data-variant data-price="{{ variant.price | money | escape }}" data-amount="{{ variant.price }}" data-compare="{% if variant.compare_at_price > variant.price %}{{ variant.compare_at_price | money | escape }}{% endif %}" data-available="{{ variant.available }}" data-max="{{ vmax }}" data-title="{{ variant.title | escape }}" data-sku="{{ variant.sku | escape }}" data-media-id="{{ variant.featured_media.id }}" {% if variant.id == v.id %}checked{% endif %}><b>{{ variant.title | escape }}</b><span>{{ variant.price | money }}{% unless variant.available %} · sold out{% endunless %}</span></label>
+          {%- endfor -%}
+        </fieldset>
+      {%- endif -%}
+      {%- if product.selling_plan_groups.size > 0 -%}
+        <label class="field" style="margin-bottom:20px">How often<select name="selling_plan">
+          {%- unless product.requires_selling_plan -%}<option value="">Just this once</option>{%- endunless -%}
+          {%- for group in product.selling_plan_groups -%}<optgroup label="{{ group.name | escape }}">{%- for plan in group.selling_plans -%}<option value="{{ plan.id }}">{{ plan.name | escape }}</option>{%- endfor -%}</optgroup>{%- endfor -%}
+        </select></label>
+      {%- endif -%}
+      <div class="buy-row" data-buyrow>
+        <div class="qty"><button type="button" data-step="-1" aria-label="Decrease quantity">−</button><input type="number" name="quantity" value="1" min="1" {% if max != '' and max > 0 %}max="{{ max }}"{% endif %} inputmode="numeric" aria-label="Quantity"><button type="button" data-step="1" aria-label="Increase quantity">+</button></div>
+        <button class="btn" type="submit" name="add" data-add {% unless v.available %}disabled{% endunless %}><span data-add-label>{% if v.available %}Add to bag{% else %}Sold out{% endif %}</span><span data-add-total>{{ v.price | money }}</span></button>
+        {% render 'wish', product: product %}
+      </div>
+      {%- if section.settings.dynamic_checkout -%}<div style="margin-top:10px">{{ form | payment_button }}</div>{%- endif -%}
+    {%- endform -%}
+    <p class="stock-note {% unless v.available %}is-out{% endunless %}" data-stock role="status">{% if v.available %}In stock{% else %}Sold out{% endif %}</p>
+    {% render 'pincode', id: section.id %}
+    {%- if product.metafields.custom.ingredients != blank or product.metafields.custom.allergens != blank -%}<details class="acc" open><summary>Ingredients and allergens</summary><div class="acc-body">{% if product.metafields.custom.ingredients != blank %}{{ product.metafields.custom.ingredients | metafield_tag }}{% endif %}{% if product.metafields.custom.allergens != blank %}<p><b>Allergens</b></p>{{ product.metafields.custom.allergens | metafield_tag }}{% endif %}</div></details>{%- endif -%}
+    {%- if product.metafields.custom.nutrition != blank -%}<details class="acc"><summary>Nutrition</summary><div class="acc-body">{{ product.metafields.custom.nutrition | metafield_tag }}</div></details>{%- endif -%}
+    {%- for block in section.blocks -%}
+      {%- case block.type -%}
+        {%- when '@app' -%}{% render block %}
+        {%- when 'disclosure' -%}<details class="acc" {{ block.shopify_attributes }}><summary>{{ block.settings.title | escape }}</summary><div class="acc-body">{{ block.settings.body }}</div></details>
+      {%- endcase -%}
+    {%- endfor -%}
+    <p class="small muted" style="margin-top:14px" {% if v.sku == blank %}hidden{% endif %}>SKU <span data-sku>{{ v.sku | escape }}</span></p>
+  </div>
+</article>
+{%- if product.metafields.custom.ingredients != blank and product.metafields.custom.ingredients.type == 'single_line_text_field' or product.metafields.custom.ingredients.type == 'multi_line_text_field' -%}
+<section class="inside" style="--bg:{{ backdrop }}">
+  <div class="inside-media">{%- if product.images.size > 1 -%}{{ product.images[1] | image_url: width: 1200 | image_tag: loading: 'lazy', data-parallax: '0.1', alt: '' }}{%- elsif known == 'true' -%}<img src="{{ product.handle | append: '-food.webp' | asset_url }}" alt="" loading="lazy" data-parallax="0.1">{%- endif -%}</div>
+  <div class="inside-copy" data-reveal><h2 class="h-md">What’s inside</h2><ul class="inside-list">{%- assign items = product.metafields.custom.ingredients.value | split: ',' -%}{%- for item in items -%}<li>{{ item | strip | escape }}</li>{%- endfor -%}</ul></div>
+</section>
+{%- endif -%}
+{%- assign mate = product.metafields.custom.pairs_with.value -%}
+{%- if mate != blank and mate.available and v.available -%}
+{%- capture mate_color -%}{%- render 'flavour', product: mate, field: 'color' -%}{%- endcapture -%}
+<section class="sec--tight"><div class="wrap"><div class="sec-head"><div><h2 class="h-md">Better together.</h2></div></div>
+  <div class="pair" data-reveal>
+    <a class="pair-item" href="{{ product.url }}" style="--f:{{ color }}"><span class="card-media">{% render 'product-image', product: product, width: 300 %}</span><span><b class="h-sm">{{ product.title | escape }}</b><br><span class="small muted">{{ v.price | money }}</span></span></a>
+    <span class="pair-plus" aria-hidden="true">+</span>
+    <a class="pair-item" href="{{ mate.url }}" style="--f:{{ mate_color }}"><span class="card-media">{% render 'product-image', product: mate, width: 300 %}</span><span><b class="h-sm">{{ mate.title | escape }}</b><br><span class="small muted">{{ mate.selected_or_first_available_variant.price | money }}</span></span></a>
+    <div class="pair-total"><span class="price">Both for {{ v.price | plus: mate.selected_or_first_available_variant.price | money }}</span><button class="btn btn--sm" type="button" data-pair="{{ v.id }},{{ mate.selected_or_first_available_variant.id }}"><span>Add the pair</span>{% render 'icon', name: 'arrow' %}</button></div>
+  </div>
+</div></section>
+{%- endif -%}
+<div class="stickybuy" data-stickybuy>
+  <div class="stickybuy-info">{% render 'product-image', product: product, width: 160 %}<div><b>{{ product.title | escape }}</b><span data-sticky-meta>{% unless product.has_only_default_variant %}{{ v.title | escape }} · {% endunless %}{{ v.price | money }}</span></div></div>
+  <button class="btn btn--sm" type="submit" form="{{ form_id }}" data-add {% unless v.available %}disabled{% endunless %}><span data-add-label>{% if v.available %}Add to bag{% else %}Sold out{% endif %}</span></button>
+</div>
+<script type="application/ld+json">{{ product | structured_data }}</script>
+<script type="application/json" data-recent-product>{"handle":{{ product.handle | json }},"title":{{ product.title | json }},"url":{{ product.url | json }}}</script>
+<div class="wrap sec--tight" data-recent hidden><div class="sec-head"><div><h2 class="h-md">Recently viewed.</h2></div></div><div class="grid" data-recent-grid></div></div>
+{% schema %}{"name":"Product details","settings":[{"type":"checkbox","id":"dynamic_checkout","label":"Show accelerated checkout","default":false},{"type":"checkbox","id":"twin_slide","label":"Show two-pack image on bundled renders","info":"Turn off if second variants are not twin packs.","default":true}],"blocks":[{"type":"@app"},{"type":"disclosure","name":"Disclosure","settings":[{"type":"text","id":"title","label":"Title","default":"Storage and disclosures"},{"type":"richtext","id":"body","label":"Details"}]}]}{% endschema %}

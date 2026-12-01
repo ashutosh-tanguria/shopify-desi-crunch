@@ -1,0 +1,7 @@
+<section class="sec"><div class="wrap statement">
+  <aside><span class="deva">{{ section.settings.hindi | escape }}</span>{{ section.settings.aside | escape }}</aside>
+  <div><p class="statement-text" data-words>{{ section.settings.text | escape }}</p>
+    {%- if section.blocks.size > 0 -%}<div class="facts" data-reveal>{%- for block in section.blocks -%}<div {{ block.shopify_attributes }}><b>{{ block.settings.value | escape }}</b><span>{{ block.settings.label | escape }}</span></div>{%- endfor -%}</div>{%- endif -%}
+  </div>
+</div></section>
+{% schema %}{"name":"Brand statement","max_blocks":3,"settings":[{"type":"text","id":"hindi","label":"Hindi accent","default":"देसी स्वाद"},{"type":"text","id":"aside","label":"Side note","default":"A snack house built around one Indian pantry."},{"type":"textarea","id":"text","label":"Statement","default":"You grew up with these flavours in steel dabbas and paper cones. We gave each one a number, a colour and a pack worth leaving on the table."}],"blocks":[{"type":"fact","name":"Fact","settings":[{"type":"text","id":"value","label":"Figure","default":"30"},{"type":"text","id":"label","label":"Label","default":"flavours in the index"}]}],"presets":[{"name":"Brand statement"}]}{% endschema %}

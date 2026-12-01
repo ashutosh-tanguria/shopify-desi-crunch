@@ -1,0 +1,75 @@
+{%- assign mode = section.settings.mode -%}
+{% render 'page-head', title: page.title %}
+{%- if page.content != blank -%}<div class="wrap sec--tight"><div class="prose">{{ page.content }}</div></div>{%- endif -%}
+{%- case mode -%}
+{%- when 'wishlist' -%}
+  <section class="wrap sec--tight" style="padding-bottom:110px"><h2 class="sr">Saved products</h2>
+    <div class="grid" data-wishlist aria-live="polite"></div>
+    <div class="empty" data-wishlist-empty hidden><h2 class="h-md">Nothing saved yet.</h2><p>Tap the heart on any product to keep it here.</p><a class="btn" href="{{ routes.all_products_collection_url }}"><span>Browse the pantry</span>{% render 'icon', name: 'arrow' %}</a></div>
+    <noscript><p>Your wishlist needs JavaScript.</p></noscript>
+  </section>
+{%- when 'box' or 'subscription' -%}
+  {%- assign chosen = section.settings.collection | default: collections.all -%}
+  {%- if mode == 'subscription' -%}
+    <section class="wrap sec--tight"><div class="how">{%- assign steps = 'Pick eligible snacks|Choose products that offer a delivery plan.~Choose a rhythm|Plans and prices come from your subscription app.~Stay in control|Manage the plan from your account, as your provider allows.' | split: '~' -%}{%- for s in steps -%}{%- assign parts = s | split: '|' -%}<div><b>{{ parts[0] }}</b><p>{{ parts[1] }}</p></div>{%- endfor -%}</div></section>
+    {%- assign eligible = 0 -%}
+    <section class="wrap sec--tight" style="padding-bottom:90px"><div class="sec-head"><div><h2 class="h-md">Available on subscription</h2></div></div>
+      <div class="grid">{%- for product in chosen.products limit: 50 -%}{%- if product.selling_plan_groups.size > 0 -%}{% render 'card', product: product %}{%- assign eligible = eligible | plus: 1 -%}{%- endif -%}{%- endfor -%}</div>
+      {%- if eligible == 0 -%}<p class="notice">No products have a delivery plan yet. Subscriptions appear here once a Shopify subscription app adds selling plans to products.</p>{%- endif -%}
+    </section>
+  {%- else -%}
+  <section class="wrap" style="padding-block:34px 110px" data-box>
+    <h2 class="h-md" style="margin-bottom:22px">Choose your size</h2>
+    <div class="sizes" role="group" aria-label="Box size" style="margin-bottom:34px">{%- assign sizes = '4,6,8,12' | split: ',' -%}{%- for n in sizes -%}<button class="size" type="button" data-box-size="{{ n }}" aria-pressed="{{ forloop.first }}"><b>{{ n }}</b><span>packs</span></button>{%- endfor -%}</div>
+    {%- if section.settings.note != blank -%}<p class="notice" style="margin-bottom:30px">{{ section.settings.note | escape }}</p>{%- endif -%}
+    <div class="builder">
+      <div>
+        {%- assign types = chosen.products | map: 'type' | uniq -%}
+        <div class="builder-tools"><div class="chips" role="group" aria-label="Product type"><button class="chip" type="button" data-box-filter="" aria-pressed="true">All</button>{%- for type in types -%}{%- if type != blank and type != section.settings.exclude_type -%}<button class="chip" type="button" data-box-filter="{{ type | escape }}" aria-pressed="false">{{ type | escape }}</button>{%- endif -%}{%- endfor -%}</div></div>
+        <div class="picker">
+          {%- for product in chosen.products limit: 50 -%}
+            {%- assign v = product.selected_or_first_available_variant -%}
+            {%- if product.type != section.settings.exclude_type and product.requires_selling_plan == false -%}
+              {%- capture color -%}{%- render 'flavour', product: product, field: 'color' -%}{%- endcapture -%}
+              {%- assign vmax = '' -%}{%- if v.inventory_management == 'shopify' and v.inventory_policy == 'deny' -%}{%- assign vmax = v.inventory_quantity -%}{%- endif -%}
+              <article class="pk" style="--f:{{ color }}" data-pk="{{ v.id }}" data-type="{{ product.type | escape }}" data-price="{{ v.price }}" data-title="{{ product.title | escape }}" data-max="{{ vmax }}" data-available="{{ v.available }}">
+                <a class="card-media" href="{{ product.url }}" tabindex="-1" aria-hidden="true">{% render 'product-image', product: product, width: 360 %}</a>
+                <h3>{{ product.title | escape }}</h3><small>{% unless product.has_only_default_variant %}{{ v.title | escape }} · {% endunless %}{{ v.price | money }}</small>
+                <div class="qty qty--sm" data-pk-qty hidden><button type="button" data-box-step="-1" aria-label="Remove one {{ product.title | escape }}">−</button><span></span><button type="button" data-box-step="1" aria-label="Add one {{ product.title | escape }}">+</button></div>
+                <button class="pk-add" type="button" data-box-step="1" {% unless v.available %}disabled{% endunless %} aria-label="Add {{ product.title | escape }} to box">{% if v.available %}Add to box{% else %}Sold out{% endif %}</button>
+              </article>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </div>
+      <aside class="trayside" aria-label="Your box">
+        <h2><span>Your box</span><span data-box-count>0/4</span></h2><div class="meter"><i data-box-meter style="width:0"></i></div>
+        <div class="tray" data-box-tray style="--cols:2"></div>
+        <div class="small" data-box-status aria-live="polite"></div>
+        <div class="sum sum--total" style="border-color:rgba(255,255,255,.25)"><span>Packs total</span><span data-box-total></span></div>
+        <button class="btn btn--light btn--block" type="button" data-box-submit disabled><span>Add box to bag</span>{% render 'icon', name: 'arrow' %}</button>
+        <div style="display:flex;justify-content:space-between;gap:12px"><button class="link" type="button" data-box-surprise>Fill the rest for me</button><button class="link" type="button" data-box-clear>Empty box</button></div>
+      </aside>
+    </div>
+    <div class="tray-bar" data-tray-bar><span></span><button class="btn btn--light btn--sm" type="button" data-box-jump><span>View box</span></button></div>
+  </section>
+  {%- endif -%}
+{%- when 'locator' -%}
+  <section class="wrap sec">
+    {%- assign stores = 0 -%}
+    {%- for block in section.blocks -%}{%- if block.type == 'store' -%}<details class="acc" open {{ block.shopify_attributes }}><summary>{{ block.settings.name | escape }}</summary><div class="acc-body">{{ block.settings.address }}</div></details>{%- assign stores = stores | plus: 1 -%}{%- endif -%}{%- endfor -%}
+    {%- if stores == 0 -%}<p class="lede">No store locations are listed yet.</p>{%- endif -%}
+    <div style="max-width:520px;margin-top:30px">{% render 'pincode', id: 'locator' %}</div>
+  </section>
+{%- when 'tracking' -%}
+  <section class="wrap sec"><div class="prose"><p>Use the order status link in your confirmation email, or sign in to see your orders.</p><div><a class="btn" href="{{ routes.account_url }}"><span>View your orders</span>{% render 'icon', name: 'arrow' %}</a></div></div></section>
+{%- endcase -%}
+<div class="wrap">
+  {%- for block in section.blocks -%}
+    {%- case block.type -%}
+      {%- when '@app' -%}{% render block %}
+      {%- when 'question' -%}<details class="acc" {{ block.shopify_attributes }}><summary>{{ block.settings.question | escape }}</summary><div class="acc-body">{{ block.settings.answer }}</div></details>
+    {%- endcase -%}
+  {%- endfor -%}
+</div>
+{% schema %}{"name":"Shopping tool page","settings":[{"type":"select","id":"mode","label":"Tool","options":[{"value":"wishlist","label":"Wishlist"},{"value":"box","label":"Snack box"},{"value":"subscription","label":"Subscription"},{"value":"locator","label":"Store locator"},{"value":"tracking","label":"Order tracking"}],"default":"wishlist"},{"type":"collection","id":"collection","label":"Eligible collection"},{"type":"text","id":"exclude_type","label":"Product type excluded from boxes","default":"Gift Hampers"},{"type":"text","id":"note","label":"Box pricing note","default":"Packs are added at their listed prices. Any box discount is applied by Shopify or your bundle app."}],"blocks":[{"type":"@app"},{"type":"question","name":"Question","settings":[{"type":"text","id":"question","label":"Question","default":"How does it work?"},{"type":"richtext","id":"answer","label":"Answer"}]},{"type":"store","name":"Store","settings":[{"type":"text","id":"name","label":"Store name","default":"Store name"},{"type":"richtext","id":"address","label":"Address and hours"}]}]}{% endschema %}

@@ -1,0 +1,5 @@
+{%- assign list = section.settings.collection.products | default: collections.all.products -%}
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  {%- for i in (1..2) -%}{%- for product in list limit: 14 -%}<span>{{ product.title | escape }}<i class="deva">{% render 'flavour', product: product, field: 'hindi' %}</i></span>{%- else -%}<span>{{ shop.name | escape }}<i class="deva">देसी स्वाद</i></span><span>Desi roots. Modern cravings.</span>{%- endfor -%}{%- endfor -%}
+</div></div>
+{% schema %}{"name":"Flavour ticker","settings":[{"type":"collection","id":"collection","label":"Collection"}],"presets":[{"name":"Flavour ticker"}]}{% endschema %}

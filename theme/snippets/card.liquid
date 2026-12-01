@@ -1,0 +1,28 @@
+{%- assign v = product.selected_or_first_available_variant -%}
+{%- capture color -%}{%- render 'flavour', product: product, field: 'color' -%}{%- endcapture -%}
+{%- capture no -%}{%- render 'flavour', product: product, field: 'no' -%}{%- endcapture -%}
+<article class="card" style="--f:{{ color }}" {% unless static %}data-reveal{% endunless %}>
+  <div style="position:relative">
+    <a class="card-media" href="{{ product.url }}" tabindex="-1" aria-hidden="true">
+      {%- render 'product-image', product: product, width: 720 -%}
+      {%- render 'product-image', product: product, width: 720, kind: 'food' -%}
+      {%- if product.available == false -%}<span class="card-tag">Sold out</span>{%- elsif product.tags contains 'new' -%}<span class="card-tag">New</span>{%- elsif product.tags contains 'bestseller' -%}<span class="card-tag">Best seller</span>{%- endif -%}
+    </a>
+    {%- if no != blank -%}<span class="card-no">No. {{ no }}</span>{%- endif -%}
+    {%- render 'wish', product: product -%}
+    <button class="quick" type="button" data-quick="{{ product.handle }}">Quick view</button>
+  </div>
+  <div class="card-body">
+    <h3><a href="{{ product.url }}">{{ product.title | escape }}</a></h3>
+    <small>{% unless product.has_only_default_variant %}{{ v.title | escape }}{% else %}{{ product.type | escape }}{% endunless %}</small>
+    <div class="price">{{ v.price | money }}{% if v.compare_at_price > v.price %}<s>{{ v.compare_at_price | money }}</s>{% endif %}</div>
+  </div>
+  {%- if product.requires_selling_plan -%}
+    <a class="card-add" href="{{ product.url }}">Choose a plan</a>
+  {%- else -%}
+    <form method="post" action="{{ routes.cart_add_url }}" class="dc-add-form">
+      <input type="hidden" name="id" value="{{ v.id }}">
+      <button class="card-add" type="submit" {% unless v.available %}disabled{% endunless %} aria-label="{% if v.available %}Add{% else %}Sold out:{% endif %} {{ product.title | escape }}">{% if v.available %}Add to bag{% else %}Sold out{% endif %}</button>
+    </form>
+  {%- endif -%}
+</article>

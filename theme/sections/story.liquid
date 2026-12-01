@@ -1,0 +1,11 @@
+<section class="story" data-story>
+  <div class="story-media" aria-hidden="true">{%- for block in section.blocks -%}<img class="{% if forloop.first %}is-on{% endif %}" src="{%- if block.settings.image != blank -%}{{ block.settings.image | image_url: width: 1100 }}{%- else -%}{{ block.settings.art | append: '-food.webp' | asset_url }}{%- endif -%}" alt="" loading="lazy">{%- endfor -%}</div>
+  <div>{%- for block in section.blocks -%}
+    <article class="story-step" {{ block.shopify_attributes }}>
+      <img src="{%- if block.settings.image != blank -%}{{ block.settings.image | image_url: width: 900 }}{%- else -%}{{ block.settings.art | append: '-food.webp' | asset_url }}{%- endif -%}" alt="" loading="lazy">
+      <span class="deva" data-reveal>{{ block.settings.hindi | escape }}</span><h2 class="h-lg" data-reveal>{{ block.settings.title | escape }}</h2><p class="lede" data-reveal>{{ block.settings.text | escape }}</p>
+      {%- if block.settings.link != blank -%}<div data-reveal><a class="link" href="{{ block.settings.link }}">{{ block.settings.link_label | escape }} {% render 'icon', name: 'arrow' %}</a></div>{%- endif -%}
+    </article>
+  {%- endfor -%}</div>
+</section>
+{% schema %}{"name":"Ingredient story","max_blocks":6,"blocks":[{"type":"step","name":"Ingredient","settings":[{"type":"text","id":"hindi","label":"Hindi name","default":"मखाना"},{"type":"text","id":"title","label":"Title","default":"Makhana"},{"type":"textarea","id":"text","label":"Text","default":"The popped seed of a water lily that grows in ponds."},{"type":"image_picker","id":"image","label":"Image"},{"type":"select","id":"art","label":"Bundled artwork","default":"himalayan-salt-makhana","options":[{"value":"himalayan-salt-makhana","label":"Makhana"},{"value":"bajra-jeera-bites","label":"Millet bites"},{"value":"til-gur-bites","label":"Sesame jaggery"},{"value":"chana-jor-garam","label":"Spiced chickpeas"},{"value":"nutty-delight-trail-mix","label":"Nuts"}]},{"type":"url","id":"link","label":"Link"},{"type":"text","id":"link_label","label":"Link label","default":"Explore"}]}],"presets":[{"name":"Ingredient story","blocks":[{"type":"step"}]}]}{% endschema %}

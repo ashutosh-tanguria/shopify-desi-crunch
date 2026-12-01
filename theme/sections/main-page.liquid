@@ -1,0 +1,16 @@
+{% render 'page-head', title: page.title, text: section.settings.intro %}
+<section class="wrap sec">
+  <div class="{% if section.settings.side_menu.links.size > 0 %}docgrid{% else %}article-wrap{% endif %}">
+    {%- if section.settings.side_menu.links.size > 0 -%}<nav class="docnav" aria-label="{{ section.settings.side_menu.title | escape }}">{%- for link in section.settings.side_menu.links -%}<a href="{{ link.url }}" {% if link.active %}aria-current="page"{% endif %}>{{ link.title | escape }}</a>{%- endfor -%}</nav>{%- endif -%}
+    <div class="prose">{{ page.content }}</div>
+  </div>
+  {%- for block in section.blocks -%}
+    {%- case block.type -%}
+      {%- when 'feature' -%}
+        <div class="feature" data-reveal {{ block.shopify_attributes }}><div class="feature-media">{%- if block.settings.image != blank -%}{{ block.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy' }}{%- else -%}<img src="{{ block.settings.art | append: '.webp' | asset_url }}" alt="" loading="lazy">{%- endif -%}</div><div class="prose"><h2>{{ block.settings.heading | escape }}</h2>{{ block.settings.text }}</div></div>
+      {%- when 'question' -%}<details class="acc article-wrap" {{ block.shopify_attributes }}><summary>{{ block.settings.question | escape }}</summary><div class="acc-body">{{ block.settings.answer }}</div></details>
+      {%- when '@app' -%}{% render block %}
+    {%- endcase -%}
+  {%- endfor -%}
+</section>
+{% schema %}{"name":"Content page","settings":[{"type":"text","id":"intro","label":"Intro line"},{"type":"link_list","id":"side_menu","label":"Side menu (policies)"}],"blocks":[{"type":"@app"},{"type":"feature","name":"Image and text","settings":[{"type":"text","id":"heading","label":"Heading","default":"Heading"},{"type":"richtext","id":"text","label":"Text"},{"type":"image_picker","id":"image","label":"Image"},{"type":"select","id":"art","label":"Bundled artwork","default":"scene-pantry","options":[{"value":"scene-pantry","label":"Pantry"},{"value":"scene-chai","label":"Chai table"},{"value":"scene-subscribe","label":"Pack display"}]}]},{"type":"question","name":"Question","settings":[{"type":"text","id":"question","label":"Question","default":"A common question"},{"type":"richtext","id":"answer","label":"Answer"}]}]}{% endschema %}

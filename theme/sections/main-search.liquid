@@ -1,0 +1,12 @@
+<header class="phead"><div class="wrap">{% render 'crumbs', title: 'Search' %}<h1 class="h-xl">Search the pantry.</h1>
+  <form class="inline" action="{{ routes.search_url }}" method="get" role="search" style="max-width:620px;margin-top:22px"><label class="sr" for="SearchInput">Search</label><input id="SearchInput" name="q" type="search" value="{{ search.terms | escape }}" required><input type="hidden" name="type" value="product"><button class="btn" type="submit">Search</button></form></div></header>
+<section class="wrap sec--tight" style="padding-bottom:110px">
+  {%- if search.performed -%}
+    {%- paginate search.results by 24 -%}
+      <div class="results-line" role="status">{{ search.results_count }} result{% if search.results_count != 1 %}s{% endif %} for “{{ search.terms | escape }}”</div><h2 class="sr">Results</h2>
+      <div class="grid">{%- for item in search.results -%}{%- if item.object_type == 'product' -%}{% render 'card', product: item %}{%- else -%}<article class="jcard"><h3><a href="{{ item.url }}">{{ item.title | escape }}</a></h3><p>{{ item.content | strip_html | truncate: 120 }}</p></article>{%- endif -%}{%- else -%}<p>Nothing matched. Try an ingredient or a flavour.</p>{%- endfor -%}</div>
+      {% render 'pager', paginate: paginate %}
+    {%- endpaginate -%}
+  {%- endif -%}
+</section>
+{% schema %}{"name":"Search results","settings":[]}{% endschema %}

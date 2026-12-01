@@ -1,0 +1,73 @@
+{%- liquid
+  assign handle = collection.handle
+  capture known
+    render 'shelf', handle: handle, field: 'known'
+  endcapture
+  assign sort_by = collection.sort_by | default: collection.default_sort_by
+  assign active = 0
+  for filter in collection.filters
+    assign active = active | plus: filter.active_values.size
+    if filter.type == 'price_range' and filter.min_value.value != nil
+      assign active = active | plus: 1
+    elsif filter.type == 'price_range' and filter.max_value.value != nil
+      assign active = active | plus: 1
+    endif
+  endfor
+  assign handles = 'makhana,namkeen,millet,bars,trail,sweets,breakfast,gifts' | split: ','
+-%}
+{%- if collection.image != blank or known == 'true' -%}
+<header class="chead" style="--bg:{% render 'shelf', handle: handle, field: 'color' %}">
+  <div class="chead-copy">{% render 'crumbs', title: collection.title, parent_title: 'Shop', parent_url: routes.all_products_collection_url %}<div><span class="deva">{% render 'shelf', handle: handle, field: 'hindi' %}</span><h1 class="h-xl">{{ collection.title | escape }}</h1>{% if collection.description != blank %}<div class="lede">{{ collection.description }}</div>{% endif %}</div></div>
+  <div class="chead-art">{%- if collection.image != blank -%}{{ collection.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high' }}{%- else -%}<img src="{{ 'cat-' | append: handle | append: '.webp' | asset_url }}" alt="" fetchpriority="high" width="1500" height="1150">{%- endif -%}</div>
+</header>
+{%- else -%}
+<header class="phead"><div class="wrap">{% render 'crumbs', title: collection.title %}<h1 class="h-xl">{{ collection.title | escape }}</h1>{% if collection.description != blank %}<div class="lede">{{ collection.description }}</div>{% endif %}</div></header>
+{%- endif -%}
+<div class="toolbar"><div class="wrap">
+  <nav class="chips" aria-label="Shelves">
+    <a class="chip {% if collection.handle == 'all' %}is-on{% endif %}" href="{{ routes.all_products_collection_url }}">All</a>
+    {%- if section.settings.chips.links.size > 0 -%}
+      {%- for link in section.settings.chips.links -%}<a class="chip {% if link.active %}is-on{% endif %}" href="{{ link.url }}">{{ link.title | escape }}</a>{%- endfor -%}
+    {%- else -%}
+      {%- for h in handles -%}{%- if collections[h].url != blank -%}<a class="chip {% if collection.handle == h %}is-on{% endif %}" href="{{ collections[h].url }}">{{ collections[h].title | escape }}</a>{%- endif -%}{%- endfor -%}
+    {%- endif -%}
+  </nav>
+  <div class="toolbar-right">
+    {%- if collection.filters.size > 0 -%}<button class="chip" type="button" data-open-panel="FilterPanel">Filter{% if active > 0 %} ({{ active }}){% endif %}</button>{%- endif -%}
+    <label><span class="sr">Sort by</span><select name="sort_by" form="FilterForm" data-autosubmit>{%- for option in collection.sort_options -%}<option value="{{ option.value }}" {% if option.value == sort_by %}selected{% endif %}>{{ option.name | escape }}</option>{%- endfor -%}</select></label>
+    <noscript><button class="chip" type="submit" form="FilterForm">Apply</button></noscript>
+  </div>
+</div></div>
+{%- paginate collection.products by 24 -%}
+<section class="wrap" style="padding-bottom:110px">
+  <h2 class="sr">Products</h2>
+  <div class="results-line"><span>{{ collection.products_count }} product{% if collection.products_count != 1 %}s{% endif %}</span>
+    {%- for filter in collection.filters -%}
+      {%- for value in filter.active_values -%}<a class="chip" href="{{ value.url_to_remove }}" aria-label="Remove filter {{ value.label | escape }}">{{ value.label | escape }} ✕</a>{%- endfor -%}
+      {%- if filter.type == 'price_range' -%}{%- if filter.min_value.value != nil or filter.max_value.value != nil -%}<a class="chip" href="{{ filter.url_to_remove }}">{{ filter.label | escape }} ✕</a>{%- endif -%}{%- endif -%}
+    {%- endfor -%}
+    {%- if active > 0 -%}<a class="link" href="{{ collection.url }}?sort_by={{ sort_by }}">Clear all</a>{%- endif -%}
+  </div>
+  <div class="grid">{%- for product in collection.products -%}{% render 'card', product: product %}{%- else -%}<div class="empty" style="grid-column:1/-1"><h2 class="h-md">Nothing on this shelf matches.</h2><a class="btn" href="{{ collection.url }}"><span>Clear filters</span></a></div>{%- endfor -%}</div>
+  {% render 'pager', paginate: paginate %}
+</section>
+{%- endpaginate -%}
+<div class="drawer" id="FilterPanel" role="dialog" aria-modal="true" aria-label="Filter" hidden>
+  <div class="drawer-head"><h2>Filter</h2><button class="icon-btn" type="button" data-close aria-label="Close">{% render 'icon', name: 'close' %}</button></div>
+  <div class="drawer-body">
+    <form class="filters" id="FilterForm" method="get" action="{{ collection.url }}">
+      {%- for filter in collection.filters -%}
+        <fieldset style="border:0"><legend class="label">{{ filter.label | escape }}</legend>
+        {%- case filter.type -%}
+          {%- when 'price_range' -%}
+            <div class="form-2"><label class="field">From<input type="number" name="{{ filter.min_value.param_name }}" min="0" {% if filter.min_value.value != nil %}value="{{ filter.min_value.value | divided_by: 100 }}"{% endif %} placeholder="0"></label><label class="field">To<input type="number" name="{{ filter.max_value.param_name }}" min="0" {% if filter.max_value.value != nil %}value="{{ filter.max_value.value | divided_by: 100 }}"{% endif %} placeholder="{{ filter.range_max | divided_by: 100 }}"></label></div>
+          {%- else -%}
+            {%- for value in filter.values -%}<label class="check"><input type="checkbox" name="{{ value.param_name }}" value="{{ value.value | escape }}" {% if value.active %}checked{% endif %} {% if value.count == 0 and value.active == false %}disabled{% endif %}>{{ value.label | escape }} ({{ value.count }})</label>{%- endfor -%}
+        {%- endcase -%}
+        </fieldset>
+      {%- endfor -%}
+    </form>
+  </div>
+  <div class="drawer-foot"><button class="btn btn--block" type="submit" form="FilterForm">Show results</button><a class="btn btn--line btn--block" href="{{ collection.url }}">Clear filters</a></div>
+</div>
+{% schema %}{"name":"Collection products","settings":[{"type":"link_list","id":"chips","label":"Shelf chips menu (optional)"}]}{% endschema %}
